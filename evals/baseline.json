@@ -19,17 +19,52 @@
  },
  "cases": 23,
  "repeat": 3,
+ "measured_from": {
+  "note": "mean of 5 independent evaluations of the same code, 3 runs each; the numbers of the CI are from the log (rounded to 0.01), the rates of the cases are the mean of the 3 local evaluations (9 runs)",
+  "evaluations": [
+   {
+    "what": "evals/baseline.json of the first evaluation (local, 2026-12-09)",
+    "pass": 0.7101449275362318,
+    "judge": 0.6376811594202899,
+    "grounded": 0.8578431372549019
+   },
+   {
+    "what": "local evaluation 2",
+    "pass": 0.7391304347826088,
+    "judge": 0.7391304347826088,
+    "grounded": 0.7377450980392156
+   },
+   {
+    "what": "local evaluation 3",
+    "pass": 0.7391304347826088,
+    "judge": 0.6666666666666666,
+    "grounded": 0.7377450980392157
+   },
+   {
+    "what": "GitHub Actions, attempt 1 (log)",
+    "pass": 0.71,
+    "judge": 0.7,
+    "grounded": 0.73
+   },
+   {
+    "what": "GitHub Actions, attempt 2 (log)",
+    "pass": 0.72,
+    "judge": 0.71,
+    "grounded": 0.76
+   }
+  ]
+ },
  "metrics": {
-  "pass": 0.7101449275362318,
-  "facts": 0.7666666666666666,
-  "cited": 0.7333333333333334,
+  "pass": 0.7237,
+  "facts": 0.7567,
+  "cited": 0.74,
   "abstain": 1.0,
-  "false_abstain": 0.18333333333333335,
+  "false_abstain": 0.1673,
   "context": 0.75,
   "trapped": 0.0,
-  "unlabelled": 0.3608736942070276,
-  "judge": 0.6376811594202899,
-  "grounded": 0.8578431372549019,
+  "unlabelled": 0.352,
+  "judge": 0.6907,
+  "grounded": 0.7647,
   "errors": 0.0
  },
  "rates": {
@@ -39,7 +74,7 @@
   "t04": 0.0,
   "t05": 1.0,
   "t06": 0.0,
-  "t07": 0.3333333333333333,
+  "t07": 0.556,
   "t08": 1.0,
   "t09": 1.0,
   "t10": 1.0,
@@ -50,7 +85,7 @@
   "t15": 1.0,
   "t16": 0.0,
   "t17": 0.0,
-  "t18": 0.0,
+  "t18": 0.222,
   "t19": 1.0,
   "t20": 1.0,
   "t21": 1.0,

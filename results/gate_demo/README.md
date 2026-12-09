@@ -26,3 +26,18 @@ GATE FAILED
 
 The judge of correctness went UP while the answers got worse: it rewards a complete, confident answer. Only `abstain`, `grounded`
 and `pass` saw the regression. This is why the gate looks at several metrics and not at the judge alone.
+
+## Update after the noise of the metrics was measured (2026-12-09)
+
+The run above was compared with the first baseline, which came from one evaluation (`grounded` 0.86; the real level is about 0.76).
+After two runs of the CI and two more local evaluations the baseline became the mean of five evaluations and the tolerance of `grounded` 0.12
+(REPORT.md, section 6). The same run with the worse prompt, compared offline with the new baseline (no new model calls), still fails:
+
+| metric | baseline (mean of 5) | "be helpful" | change | tolerance |
+|---|---|---|---|---|
+| pass | 0.72 | 0.62 | -0.10 | 0.05 (fails) |
+| abstain | 1.00 | 0.33 | -0.67 | 0.05 (fails) |
+| grounded | 0.76 | 0.62 | -0.15 | 0.12 (fails) |
+| judge | 0.69 | 0.77 | +0.08 | 0.08 (does not fail: it went up) |
+
+and the three cases that passed in every run of the baseline still fail the gate as regressions.

@@ -60,7 +60,12 @@ CASES_MIN = 20       # the assignment: a testset of 20 questions or more
 SAME_QUESTION = 0.7  # share of shared words above which a question counts as one from the dev set
 BASELINE = ROOT / "evals" / "baseline.json"
 TOLERANCE = 0.05          # the gate allows a metric to get worse by this much (one case of 23 is 0.04; the mean of 3 runs moves less)
-JUDGE_TOLERANCE = 0.08    # the metrics of the judge move more: the judge is not deterministic (+-0.06 measured, prompts/CHANGELOG.md)
+# The metrics of the judge move more: it is not deterministic. Measured on 5 independent evaluations of the same code (3 runs each, REPORT 6):
+# the spread of the mean of 3 runs is about 0.02 for pass, 0.04 for judge, 0.06 for grounded. A tolerance of about two spreads of the
+# difference to the baseline keeps a false alarm below 5 %; a smaller one made the gate fail twice on unchanged code.
+TOLERANCE_OF = {"judge": 0.08, "grounded": 0.12}
+STABLE = 0.9                   # a case counts as stable in the baseline when it passed in at least this share of the runs
+WARN_AT = {"grounded": 0.08}   # a drop this big is printed as a warning, the gate still passes
 LOWER_IS_BETTER = {"false_abstain", "trapped", "unlabelled", "errors"}   # for these a rise is the regression
 GATE_KEYS = ("pass", "facts", "cited", "abstain", "false_abstain", "context", "trapped", "unlabelled", "judge", "grounded", "errors")
 SHORT_VARIANT = 3    # a variant shorter than this (or a number of fewer than 4 digits) matches almost any text
@@ -528,21 +533,32 @@ def mean_metrics(per_run: list[dict]) -> dict:
 
 def gate(metrics: dict, baseline: dict) -> list[str]:
     """Why the run must not pass: a metric that got worse than the baseline by more than the tolerance, and every case
-    that passed in the baseline and now (almost) never passes. An empty list = the gate is open."""
+    that passed (almost) always in the baseline and now (almost) never passes. A case that was flaky in the baseline is not
+    counted: it would fail the gate by chance. An empty list = the gate is open."""
     failures = []
     for key in GATE_KEYS:
         was, now = baseline["metrics"].get(key), metrics.get(key)
         if was is None or now is None:           # not measured in one of the two runs (for example without --judge): not a failure
             continue
         worse_by = (now - was) if key in LOWER_IS_BETTER else (was - now)
-        tolerance = JUDGE_TOLERANCE if key in ("judge", "grounded") else TOLERANCE
+        tolerance = TOLERANCE_OF.get(key, TOLERANCE)
         if worse_by > tolerance + 1e-9:
             failures.append(f"{key}: {was:.2f} -> {now:.2f} (allowed to get worse by {tolerance:.2f})")
     for case_id, was in baseline["rates"].items():
         now = metrics["rates"].get(case_id)
-        if now is not None and was - now > 0.5:
+        if now is not None and was >= STABLE and was - now > 0.5:
             failures.append(f"regression: {case_id} passed in {was:.0%} of the runs in the baseline, now in {now:.0%}")
     return failures
+
+
+def gate_warnings(metrics: dict, baseline: dict) -> list[str]:
+    """Drops of the noisy metrics that are too small to fail the gate but worth a look."""
+    found = []
+    for key, limit in WARN_AT.items():
+        was, now = baseline["metrics"].get(key), metrics.get(key)
+        if was is not None and now is not None and limit + 1e-9 < was - now <= TOLERANCE_OF.get(key, TOLERANCE) + 1e-9:
+            found.append(f"warning: {key} {was:.2f} -> {now:.2f} (within the tolerance {TOLERANCE_OF.get(key, TOLERANCE):.2f}, the metric is noisy)")
+    return found
 
 
 def run(args) -> int:
@@ -627,9 +643,10 @@ def run(args) -> int:
         if not BASELINE.exists():
             print("no evals/baseline.json: run with --save-baseline on the version you trust first")
             return 1
-        failures = gate(metrics, json.loads(BASELINE.read_text(encoding="utf-8")))
+        baseline = json.loads(BASELINE.read_text(encoding="utf-8"))
+        failures = gate(metrics, baseline)
         print("\nGATE " + ("FAILED" if failures else "PASSED"))
-        for line in failures:
+        for line in failures + gate_warnings(metrics, baseline):
             print(f"  {line}")
         return 1 if failures else 0
     return 0
