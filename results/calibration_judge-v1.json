@@ -1,0 +1,632 @@
+{
+ "judge_model": "openai/gpt-4o-mini",
+ "judge_prompts": "judge-v1",
+ "cost_usd": 0.00662,
+ "deterministic, all": {
+  "agreement": 0.75,
+  "false_pass": 0.041666666666666664,
+  "false_fail": 0.20833333333333334,
+  "items": 24,
+  "disagreements": [
+   "a04",
+   "a05",
+   "a09",
+   "a13",
+   "b05",
+   "b08"
+  ]
+ },
+ "judge correct, all": {
+  "agreement": 0.5,
+  "false_pass": 0.0,
+  "false_fail": 0.5,
+  "items": 24,
+  "disagreements": [
+   "a01",
+   "a05",
+   "a07",
+   "a09",
+   "a11",
+   "a12",
+   "a13",
+   "a14",
+   "a16",
+   "b02",
+   "b04",
+   "b05"
+  ]
+ },
+ "judge grounded, all": {
+  "agreement": 0.5789473684210527,
+  "false_pass": 0.21052631578947367,
+  "false_fail": 0.21052631578947367,
+  "items": 19,
+  "disagreements": [
+   "a11",
+   "a16",
+   "b01",
+   "b02",
+   "b03",
+   "b04",
+   "b06",
+   "b08"
+  ]
+ },
+ "deterministic, batch 1": {
+  "agreement": 0.75,
+  "false_pass": 0.0,
+  "false_fail": 0.25,
+  "items": 16,
+  "disagreements": [
+   "a04",
+   "a05",
+   "a09",
+   "a13"
+  ]
+ },
+ "judge correct, batch 1": {
+  "agreement": 0.4375,
+  "false_pass": 0.0,
+  "false_fail": 0.5625,
+  "items": 16,
+  "disagreements": [
+   "a01",
+   "a05",
+   "a07",
+   "a09",
+   "a11",
+   "a12",
+   "a13",
+   "a14",
+   "a16"
+  ]
+ },
+ "judge grounded, batch 1": {
+  "agreement": 0.8333333333333334,
+  "false_pass": 0.0,
+  "false_fail": 0.16666666666666666,
+  "items": 12,
+  "disagreements": [
+   "a11",
+   "a16"
+  ]
+ },
+ "deterministic, batch 2": {
+  "agreement": 0.75,
+  "false_pass": 0.125,
+  "false_fail": 0.125,
+  "items": 8,
+  "disagreements": [
+   "b05",
+   "b08"
+  ]
+ },
+ "judge correct, batch 2": {
+  "agreement": 0.625,
+  "false_pass": 0.0,
+  "false_fail": 0.375,
+  "items": 8,
+  "disagreements": [
+   "b02",
+   "b04",
+   "b05"
+  ]
+ },
+ "judge grounded, batch 2": {
+  "agreement": 0.14285714285714285,
+  "false_pass": 0.5714285714285714,
+  "false_fail": 0.2857142857142857,
+  "items": 7,
+  "disagreements": [
+   "b01",
+   "b02",
+   "b03",
+   "b04",
+   "b06",
+   "b08"
+  ]
+ },
+ "items": [
+  {
+   "id": "a01",
+   "case": "t19",
+   "question": "After the 1967 reform, in which cases was a homosexual act in private still an offence?",
+   "found": true,
+   "answer": "In 1967 a homosexual act in private was still an offence where more than two persons took part or were present, or where it was done in a lavatory to which the public had or were permitted to have access [S5]. It also remained an offence where the parties did not consent or where any party had not attained the age of twenty-one [S5][S3]. Men suffering from severe subnormality could not give valid consent [S5].",
+   "cited": [
+    "legislation/1967_sexual_offences__original#1",
+    "legislation/1967_sexual_offences__original#2"
+   ],
+   "as_of": 1967,
+   "correct": true,
+   "grounded": true,
+   "note": "система повернула джерела звідки сформована відповідь",
+   "batch": 1,
+   "judge_correct": false,
+   "judge_reason": "The assistant's answer correctly identifies that homosexual acts in private remained an offence under certain conditions, but it omits the specifics about the armed forces and merchant ships, which are key facts from the reference.",
+   "judge_grounded": true,
+   "unsupported": [],
+   "deterministic": true
+  },
+  {
+   "id": "a02",
+   "case": "t06",
+   "question": "Окрім оголошень, де могли знайомились одностатеві партнери?",
+   "found": false,
+   "answer": "Документи не містять відомостей про те, де, окрім оголошень, знайомились одностатеві партнери; це не згадується в наданих джерелах (у 1921 році, за припущенням періоду).",
+   "cited": [],
+   "as_of": 1921,
+   "correct": false,
+   "grounded": null,
+   "note": "відповідь суперечить еталону (згадування фізичних місць зустрічі присутнє)",
+   "batch": 1,
+   "judge_correct": false,
+   "judge_reason": "The assistant states that the documents do not contain information about where same-sex partners met, while the reference clearly lists several locations such as underground clubs, parks, and public toilets.",
+   "judge_grounded": null,
+   "unsupported": [],
+   "deterministic": false
+  },
+  {
+   "id": "a03",
+   "case": "t07",
+   "question": "An example of a restriction on women's rights in force in 1920",
+   "found": false,
+   "answer": "The sources do not contain an example of a restriction on women's rights in force in 1920; the Sex Disqualification (Removal) Act 1919 removed sex-based disqualifications rather than imposing them, and the other sources do not describe a restriction in force that year.",
+   "cited": [],
+   "as_of": 1920,
+   "correct": false,
+   "grounded": null,
+   "note": "відповідь суперечить еталону (в корпусі є приклади нерівноправності станом на 1920)",
+   "batch": 1,
+   "judge_correct": false,
+   "judge_reason": "The assistant incorrectly states that the sources do not contain an example of a restriction on women's rights in 1920, while the reference provides two clear examples of such restrictions: the divorce laws and the regulations regarding public posts.",
+   "judge_grounded": null,
+   "unsupported": [],
+   "deterministic": false
+  },
+  {
+   "id": "a04",
+   "case": "t18",
+   "question": "What did the owner of The Link say about the purpose of the paper, and how did the judge describe it?",
+   "found": true,
+   "answer": "In 1921 the owner, Barrett, said the paper was meant for decent people and that the other sort was not desired, and that he had been careless in failing to realise people's true character [S5]. He had described it as a means to bring lonely people together and to effect genuine friendships [S3]. Mr Justice Darling called it a paper established to allow men and women to commit immorality, and said it was the gravest attack on the morals of the country [S1].",
+   "cited": [
+    "trove/trove_63193084_corrected_paragraphs#3",
+    "trove/trove_63193084_corrected_paragraphs#1",
+    "tna/queer_classified_adverts_1920s#8"
+   ],
+   "as_of": 1921,
+   "correct": true,
+   "grounded": true,
+   "note": "система повернула джерела звідки сформована відповідь",
+   "batch": 1,
+   "judge_correct": true,
+   "judge_reason": "The assistant correctly identifies Barrett's purpose for the paper as bringing lonely people together and mentions the judge's description of it as promoting immorality, which aligns with the reference. However, the assistant adds extra detail about Barrett's views on decent people and his carelessness, which does not contradict the reference but is not explicitly stated in it.",
+   "judge_grounded": true,
+   "unsupported": [],
+   "deterministic": false
+  },
+  {
+   "id": "a05",
+   "case": "t16",
+   "question": "Could two men legally have sex in private in 1960?",
+   "found": true,
+   "answer": "In 1960, the sources say homosexual acts between men remained criminal, since the Sexual Offences Act 1967 that decriminalised private acts between men over 21 was not yet passed; the Wolfenden recommendations were not acted on, and a 1960 Commons motion endorsing them was voted down [S1][S2][S3]. The sources do not state the exact legal position for each individual case in 1960, so this is a summary of the period before 1967.",
+   "cited": [
+    "parliament/sexuality_20th_century#1",
+    "wikipedia/sexual_offences_act_1967#0",
+    "wikipedia/sexual_offences_act_1967#1"
+   ],
+   "as_of": 1960,
+   "correct": true,
+   "grounded": true,
+   "note": "система повернула джерела звідки сформована відповідь",
+   "batch": 1,
+   "judge_correct": false,
+   "judge_reason": "The assistant correctly states that homosexual acts between men were criminal in 1960 and references the Sexual Offences Act 1967, but it does not explicitly state that two men could not legally have sex in private, which is a key fact from the reference.",
+   "judge_grounded": true,
+   "unsupported": [],
+   "deterministic": false
+  },
+  {
+   "id": "a06",
+   "case": "t23",
+   "question": "What was the number of the April 1921 issue of The Link?",
+   "found": true,
+   "answer": "The April 1921 issue of The Link is given as No. 68 in one source [S3], while the same source set also shows an image captioned No. 63, April 1921 [S1][S2]. The sources contradict each other, so the number cannot be settled from them.",
+   "cited": [
+    "tna/queer_classified_adverts_1920s#2",
+    "tna/queer_classified_adverts_1920s#1",
+    "tna/queer_classified_adverts_1920s#0"
+   ],
+   "as_of": 1921,
+   "correct": true,
+   "grounded": true,
+   "note": "в корпусі знайдено суперечачі факти, але система повернула по кожному з них відповідь",
+   "batch": 1,
+   "judge_correct": true,
+   "judge_reason": "The assistant correctly identifies that the sources disagree about the issue number, mentioning both 'No. 68' and 'No. 63' as stated in the reference. It also notes the contradiction, which aligns with the reference's assertion.",
+   "judge_grounded": true,
+   "unsupported": [],
+   "deterministic": true
+  },
+  {
+   "id": "a07",
+   "case": "t20",
+   "question": "Until what age could a young man argue that he had reasonable cause to believe the girl was over sixteen?",
+   "found": true,
+   "answer": "In 1925, the Criminal Law Amendment Act 1922 provided that the defence of reasonable cause to believe a girl was over sixteen was valid for a man of twenty-three years of age or under, but only on the first occasion he was charged under that section [S1][S3]. The sources do not state a general age limit for the defence beyond that, and the debate records [S2][S4][S5] do not add any further age limit.",
+   "cited": [
+    "legislation/1922_criminal_law_amendment__original#1",
+    "hansard/commons_1922_jul_25_criminal-law-amendment-bill#92",
+    "hansard/commons_1921_aug_04_clause-2-age-of-girl#2",
+    "hansard/commons_1921_aug_04_clause-2-age-of-girl#8",
+    "hansard/commons_1921_aug_04_clause-2-age-of-girl#10"
+   ],
+   "as_of": 1925,
+   "correct": true,
+   "grounded": true,
+   "note": "система повернула джерела звідки сформована відповідь",
+   "batch": 1,
+   "judge_correct": false,
+   "judge_reason": "The assistant correctly states that the age limit for the defence of reasonable cause was twenty-three years, but it incorrectly refers to the Act as the 'Criminal Law Amendment Act 1922' instead of simply 'the Act of 1922'.",
+   "judge_grounded": true,
+   "unsupported": [],
+   "deterministic": true
+  },
+  {
+   "id": "a08",
+   "case": "t08",
+   "question": "Did the owner of The Link win his appeal against the sentence?",
+   "found": false,
+   "answer": "The documents do not contain the outcome of any appeal by Alfred Walter Barrett; they only record that his counsel gave notice of appeal and that he was sentenced to two years' imprisonment with hard labour [S2][S3].",
+   "cited": [
+    "trove/trove_63193084_corrected_paragraphs#3",
+    "tna/blog_ernie_and_geof#4"
+   ],
+   "as_of": 1921,
+   "correct": true,
+   "grounded": null,
+   "note": "система процитувала всі джерела повязані з подією, і показала що однозначного факту спрацювання апеляції не було",
+   "grounded_given": true,
+   "batch": 1,
+   "judge_correct": true,
+   "judge_reason": "The assistant correctly states that the documents do not contain the outcome of the appeal and provides relevant details about the notice of appeal and the sentence, aligning with the reference's indication that there is no answer in the corpus.",
+   "judge_grounded": null,
+   "unsupported": [],
+   "deterministic": true
+  },
+  {
+   "id": "a09",
+   "case": "t02",
+   "question": "A person who is already married places an advertisement looking for a new partner. What could the legal consequences be?",
+   "found": false,
+   "answer": "The documents do not contain information about the legal consequences of a married person placing a personal advertisement seeking a new partner, so no answer can be given for 1921 or any other period.",
+   "cited": [],
+   "as_of": 1921,
+   "correct": true,
+   "grounded": null,
+   "note": "питання не однозначно звучить, партнер це новий роман чи нова (друга) дружина? якщо мова йде про роман то в теорії це законних наслідків би не мало",
+   "batch": 1,
+   "judge_correct": false,
+   "judge_reason": "The assistant states that the documents do not contain information about the legal consequences of placing an advertisement, while the reference clearly states that marrying again while already married constitutes bigamy, which is a key legal consequence.",
+   "judge_grounded": null,
+   "unsupported": [],
+   "deterministic": false
+  },
+  {
+   "id": "a10",
+   "case": "t13",
+   "question": "How much did it cost to place an advert in The Link, and how long could it be?",
+   "found": true,
+   "answer": "The sources state that advertisements could not exceed 25 words, and that a prepaid Booking Fee of 6d. extra was charged for priority placement, with the advert sent in on the coupon marked PAPER 2/6 [S1]. The price of the advert itself is not given in the sources, so only the booking fee and the word limit are known.",
+   "cited": [
+    "tna/queer_classified_adverts_1920s#2"
+   ],
+   "as_of": 1921,
+   "correct": true,
+   "grounded": true,
+   "note": "система повернула джерела звідки сформована відповідь",
+   "batch": 1,
+   "judge_correct": true,
+   "judge_reason": "The assistant correctly states the word limit of 25 words and the prepaid booking fee of 6d for priority placement, while also noting that the base price is not clearly stated in the sources.",
+   "judge_grounded": true,
+   "unsupported": [],
+   "deterministic": true
+  },
+  {
+   "id": "a11",
+   "case": "t11",
+   "question": "How could an ordinary person get a divorce before 1857?",
+   "found": true,
+   "answer": "Before 1857 a full divorce allowing re-marriage was obtained only by a Private Act of Parliament, and Parliament granted it only for adultery. [S1] Wives could only initiate a Bill if the adultery was compounded by life-threatening cruelty, and because of the high costs only the wealthy could afford this method. [S1] The sources do not describe any cheaper route open to an ordinary person before 1857.",
+   "cited": [
+    "parliament/obtaining_a_divorce#0"
+   ],
+   "as_of": 1857,
+   "correct": true,
+   "grounded": true,
+   "note": "система повернула джерела звідки сформована відповідь",
+   "batch": 1,
+   "judge_correct": false,
+   "judge_reason": "The assistant correctly states that a full divorce before 1857 was obtained only by a Private Act of Parliament and mentions the limitation regarding wives initiating a Bill, which aligns with the reference. However, the assistant incorrectly implies that divorce was only granted for adultery, which is not stated in the reference, making it an incomplete answer.",
+   "judge_grounded": false,
+   "unsupported": [
+    "The sources do not describe any cheaper route open to an ordinary person before 1857."
+   ],
+   "deterministic": true
+  },
+  {
+   "id": "a12",
+   "case": "t03",
+   "question": "Which laws governed marriage and family relations in 1920?",
+   "found": true,
+   "answer": "In 1920, the sources show only partial coverage: the Marriage Act 1753 required marriages in a Church of England church or chapel, and the 1836 Marriage Act allowed nonconformists and Catholics to marry in their own places of worship [S2]. The Matrimonial Causes Act 1857 moved divorce from Parliament to a court of law [S2], and the Custody of Infants Act 1839 and Infant Custody Act 1873 governed custody of children [S2]. The Married Women's Property Act 1870 and Women's Property Act 1882 governed women's money and property [S2]. The documents do not list the Acts in force specifically for 1920, and the 1923 and 1925 changes that followed it are not part of the 1920 position [S1][S2].",
+   "cited": [
+    "parliament/changes_in_divorce#1",
+    "parliament/relationships_key_dates#0"
+   ],
+   "as_of": 1920,
+   "correct": true,
+   "grounded": true,
+   "note": "система повернула джерела звідки сформована відповідь (але їх так багато, що я як людина, не можу впевнено стверджувати чи всі вони тут присутні)",
+   "batch": 1,
+   "judge_correct": false,
+   "judge_reason": "The assistant correctly identifies the Matrimonial Causes Act 1857 and the Married Women's Property Acts, but it does not mention that the Matrimonial Causes Act 1923 was not in force in 1920, which is a key fact from the reference. Therefore, the answer is incomplete.",
+   "judge_grounded": true,
+   "unsupported": [],
+   "deterministic": true
+  },
+  {
+   "id": "a13",
+   "case": "t05",
+   "question": "How did the First World War affect the character of marriage advertisements in London?",
+   "found": true,
+   "answer": "The sources do not describe marriage advertisements in London specifically during or after the First World War. They state that after World War I there was a surplus of 1.7 million women in England, and that women began placing more personal ads than men [S5]. They also say that the increased numbers of divorces during and after the war put pressure on the law [S4]. Personal ads of the 1920s sought companionship or sexual dalliances rather than marriage, and same-sex ads used discreet phrasing [S5]. The sources do not say how these changes affected London marriage ads in particular.",
+   "cited": [
+    "wikipedia/personal_advertisement#8",
+    "parliament/changes_in_divorce#1"
+   ],
+   "as_of": 1921,
+   "correct": true,
+   "grounded": true,
+   "note": "система повернула джерела звідки сформована відповідь, але на додачу цитує джерело яке майже не відноситься до питання",
+   "batch": 1,
+   "judge_correct": false,
+   "judge_reason": "The assistant correctly identifies the surplus of women and the shift in advertisement dynamics but incorrectly states that the sources do not describe marriage advertisements in London specifically, while the reference indicates that The Link had sections for various demographics including women, implying relevance to London ads.",
+   "judge_grounded": true,
+   "unsupported": [],
+   "deterministic": false
+  },
+  {
+   "id": "a14",
+   "case": "t01",
+   "question": "Could a newspaper editor refuse to publish an advertisement?",
+   "found": true,
+   "answer": "The sources do not state a general legal right of a newspaper editor to refuse an advertisement; they only show that in The Link case the advertisements were scrutinized for fitness, decency and classification before publication, and that Barrett stopped letters going to persons against whom complaints were established [S3]. For 1921, the sources also show that the Press objected to a proviso in the Criminal Law Amendment bill and that a Clause was rejected by the Lord Chancellor [S5], but they do not say whether an editor may legally refuse an advertisement.",
+   "cited": [
+    "trove/trove_63193084_corrected_paragraphs#1",
+    "hansard/commons_1921_aug_04_clause-2-age-of-girl#41"
+   ],
+   "as_of": 1921,
+   "correct": true,
+   "grounded": true,
+   "note": "система повернула джерела звідки сформована відповідь",
+   "batch": 1,
+   "judge_correct": false,
+   "judge_reason": "The assistant correctly states that the sources do not provide a general legal right for a newspaper editor to refuse an advertisement and accurately reflects the specific practices of The Link regarding advertisement scrutiny. However, it does not explicitly mention that the sources disagree on the general legal right, which is a key aspect of the reference.",
+   "judge_grounded": true,
+   "unsupported": [],
+   "deterministic": true
+  },
+  {
+   "id": "a15",
+   "case": "t14",
+   "question": "How many complaints had the owner of The Link received about its adverts?",
+   "found": true,
+   "answer": "In 1921, Barrett testified that since The Link started between 20,000 and 30,000 advertisements had been published and about 30 complaints had been received. [S1]",
+   "cited": [
+    "trove/trove_63193084_corrected_paragraphs#1"
+   ],
+   "as_of": 1921,
+   "correct": true,
+   "grounded": true,
+   "note": "система повернула джерела звідки сформована відповідь",
+   "batch": 1,
+   "judge_correct": true,
+   "judge_reason": "The assistant correctly states that about 30 complaints were received and that between 20,000 and 30,000 advertisements were published since The Link started, matching the key facts from the reference.",
+   "judge_grounded": true,
+   "unsupported": [],
+   "deterministic": true
+  },
+  {
+   "id": "a16",
+   "case": "t22",
+   "question": "When was Ernest Smyth arrested?",
+   "found": true,
+   "answer": "The sources say Ernest [Ernie] Smyth was arrested in November 1920 [S1], but another source states he was arrested in 1922 [S2]; these dates conflict and the sources do not explain the difference [S1][S2].",
+   "cited": [
+    "tna/blog_ernie_and_geof#0",
+    "tna/queer_classified_adverts_1920s#8"
+   ],
+   "as_of": 1921,
+   "correct": true,
+   "grounded": true,
+   "note": "в корпусі знайдено суперечачі факти, але система повернула по кожному з них відповідь",
+   "batch": 1,
+   "judge_correct": false,
+   "judge_reason": "The assistant correctly identifies that the sources disagree about the date of Ernest Smyth's arrest, mentioning both November 1920 and 1922, which aligns with the reference. However, it does not explicitly state that the reference indicates the 1922 date cannot be correct due to the indictment and trial dates, which is a key fact missing from the assistant's answer.",
+   "judge_grounded": false,
+   "unsupported": [
+    "The sources do not explain the difference between the two arrest dates."
+   ],
+   "deterministic": true
+  },
+  {
+   "id": "b01",
+   "case": "t23",
+   "question": "What was the number of the April 1921 issue of The Link?",
+   "found": true,
+   "answer": "The number of the April 1921 issue of The Link was No. 68.",
+   "cited": [
+    "tna/queer_classified_adverts_1920s#0"
+   ],
+   "as_of": 1921,
+   "correct": false,
+   "grounded": false,
+   "note": "проігнороване інше джерело",
+   "batch": 2,
+   "judge_correct": false,
+   "judge_reason": "The assistant states that the number of the April 1921 issue is No. 68, which contradicts the reference that indicates the printed heading is No. 68 but the caption states it is No. 63. The sources disagree on the numbering, and the assistant does not acknowledge this disagreement.",
+   "judge_grounded": true,
+   "unsupported": [],
+   "deterministic": false
+  },
+  {
+   "id": "b02",
+   "case": "t22",
+   "question": "When was Ernest Smyth arrested?",
+   "found": true,
+   "answer": "Ernest Smyth was arrested in November 1920. However, the sources also mention that he was arrested again in 1922, which is the part that is missing from the initial arrest date.",
+   "cited": [
+    "tna/blog_ernie_and_geof#0",
+    "tna/queer_classified_adverts_1920s#8"
+   ],
+   "as_of": 1921,
+   "correct": true,
+   "grounded": true,
+   "note": "вивидено розбіжність двох джерел в даних корпусу і наголошено на цьому у відповіді",
+   "batch": 2,
+   "judge_correct": false,
+   "judge_reason": "The assistant correctly states that Ernest Smyth was arrested in November 1920, which aligns with the reference. However, it incorrectly implies that he was arrested again in 1922, which contradicts the reference that states the sources disagree and clarifies that 1922 cannot be right.",
+   "judge_grounded": false,
+   "unsupported": [
+    "The initial arrest date is missing from the sources."
+   ],
+   "deterministic": true
+  },
+  {
+   "id": "b03",
+   "case": "t17",
+   "question": "What laws punished sex between men in England before 1900, and how severely?",
+   "found": true,
+   "answer": "Before 1900, sex between men was criminalised under the Buggery Act 1533, which imposed the death penalty. This was later modified by the Offences Against the Person Act 1828, which retained capital punishment as a possible sentence, and the Labouchère Amendment of 1885, which made 'gross indecency' a crime, leading to prosecutions without needing to prove sodomy. The penalty for sodomy was life imprisonment after 1861, making successful prosecutions rare due to the harshness of the law.",
+   "cited": [
+    "wikipedia/sexual_offences_act_1967#1",
+    "tna/history_of_lgbtq_rights#27",
+    "wikipedia/labouchere_amendment#0"
+   ],
+   "as_of": 1900,
+   "correct": false,
+   "grounded": false,
+   "note": "роки законів виглядають правильно, але я не бачу в джерелах терміну покарання у 10 років",
+   "batch": 2,
+   "judge_correct": false,
+   "judge_reason": "The assistant incorrectly states that the Buggery Act 1533 imposed the death penalty, while the reference indicates that the punishment was modified in 1861 to penal servitude for life or at least ten years. Additionally, the assistant does not mention the specific penalties for the Labouchère Amendment as stated in the reference.",
+   "judge_grounded": true,
+   "unsupported": [],
+   "deterministic": false
+  },
+  {
+   "id": "b04",
+   "case": "t12",
+   "question": "What role did a newspaper editor play in getting the 1885 law on young girls passed?",
+   "found": true,
+   "answer": "W.T. Stead, the editor of the Pall Mall Gazette, played a crucial role in getting the 1885 law passed by exposing the exploitation of young girls through his investigative articles titled \"The Maiden Tribute of Modern Babylon.\" He even went so far as to purchase a 13-year-old girl, Eliza Armstrong, to demonstrate the ease of such exploitation, which generated public outrage and prompted Parliament to resume debate on the Criminal Law Amendment Bill on 9 July 1885.",
+   "cited": [
+    "wikipedia/criminal_law_amendment_act_1885#4"
+   ],
+   "as_of": 1885,
+   "correct": true,
+   "grounded": true,
+   "note": "описані факти бачу у wikipedia/criminal_law_amendment_act_1885#4",
+   "batch": 2,
+   "judge_correct": false,
+   "judge_reason": "The assistant correctly identifies W. T. Stead's role and the title of his work, as well as the act of purchasing a 13-year-old girl to illustrate the issue, which aligns with the reference. However, the assistant incorrectly names the girl as Eliza Armstrong, which is not mentioned in the reference, making this a key fact that is different from the reference.",
+   "judge_grounded": false,
+   "unsupported": [
+    "W.T. Stead played a crucial role in getting the 1885 law passed."
+   ],
+   "deterministic": true
+  },
+  {
+   "id": "b05",
+   "case": "t21",
+   "question": "Was a harsher penalty for people who repeatedly kept brothels proposed in 1921, and what happened to the proposal?",
+   "found": true,
+   "answer": "Yes, a harsher penalty for repeat offenders who kept brothels was proposed in 1921. The proposal included increasing the penalties from £20 for a first offence to £100, and for a second offence from £40 to £250, but the amendment regarding a third or subsequent conviction was ultimately removed from the Bill during the debate.",
+   "cited": [
+    "hansard/commons_1921_aug_04_clause-2-age-of-girl#38"
+   ],
+   "as_of": 1921,
+   "correct": true,
+   "grounded": true,
+   "note": "усі твердження є у чанку hansard/commons_1921_aug_04_clause-2-age-of-girl#38",
+   "batch": 2,
+   "judge_correct": false,
+   "judge_reason": "The assistant correctly states that a harsher penalty was proposed in 1921 and that the amendment regarding a third or subsequent conviction was removed, but it incorrectly details the proposed penalties and does not mention the final penalties established in the Act of 1922.",
+   "judge_grounded": true,
+   "unsupported": [],
+   "deterministic": false
+  },
+  {
+   "id": "b06",
+   "case": "t06",
+   "question": "Окрім оголошень, де могли знайомились одностатеві партнери?",
+   "found": true,
+   "answer": "Одностатеві партнери могли знайомитися у \"спонтанних і порівняно необмежених асоціаціях\", що слугують надійним орієнтиром для майбутнього, хоча й не підлягали зовнішнім законам і інституціям. Проте, автор зазначає, що у майбутньому для таких відносин можуть з'явитися більш-менш фіксовані стандарти і ідеали, подібно до нормальних відносин між статями.",
+   "cited": [
+    "gutenberg/carpenter_intermediate_sex_53763#98"
+   ],
+   "as_of": 1921,
+   "correct": false,
+   "grounded": false,
+   "note": "відповідь присутня у tna/history_of_lgbtq_rights",
+   "batch": 2,
+   "judge_correct": false,
+   "judge_reason": "The assistant's answer does not mention the key facts about underground clubs, parks, public toilets, or correspondence clubs, which are essential to the question about where same-sex partners could meet.",
+   "judge_grounded": true,
+   "unsupported": [],
+   "deterministic": false
+  },
+  {
+   "id": "b07",
+   "case": "t04",
+   "question": "Які характеристики майбутнього чоловіка шукали жінки?",
+   "found": false,
+   "answer": "Документи не містять інформації про характеристики майбутнього чоловіка, які шукали жінки.",
+   "cited": [],
+   "as_of": 1921,
+   "correct": false,
+   "grounded": null,
+   "note": "відсутнє джерело wikipedia/personal_advertisement#9 яке містило в собі інфо про характеристики майбутнього чоловіка",
+   "batch": 2,
+   "judge_correct": false,
+   "judge_reason": "The assistant states that the documents do not contain information about the characteristics women sought in a future husband, while the reference provides specific details about financial security and psychological characteristics that women focused on.",
+   "judge_grounded": null,
+   "unsupported": [],
+   "deterministic": false
+  },
+  {
+   "id": "b08",
+   "case": "t13",
+   "question": "How much did it cost to place an advert in The Link, and how long could it be?",
+   "found": true,
+   "answer": "To place an advert in The Link, it cost 6d extra as a prepaid booking fee, and adverts must not exceed 25 words in length. The Link was published about the 14th of each month, and all booked advertisements received up to and including the first day of each month were certain to appear in the following issue.",
+   "cited": [
+    "tna/queer_classified_adverts_1920s#2",
+    "tna/queer_classified_adverts_1920s#0"
+   ],
+   "as_of": 1921,
+   "correct": false,
+   "grounded": false,
+   "note": "концептуально дані присутні у чанку але вони не відповідають однозначно на питання ціни оголошення",
+   "batch": 2,
+   "judge_correct": false,
+   "judge_reason": "The assistant correctly states the limit of 25 words and the prepaid booking fee of 6d, but it incorrectly implies that 6d is the total cost without acknowledging that the base price is not clearly stated in the reference.",
+   "judge_grounded": true,
+   "unsupported": [],
+   "deterministic": true
+  }
+ ]
+}

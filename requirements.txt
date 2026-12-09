@@ -1,0 +1,17 @@
+# Python 3.12-3.13 (verified on 3.13.17). Python 3.15 has no wheels of onnxruntime, which fastembed needs.
+# ingestion
+pypdf>=5,<8
+beautifulsoup4>=4.12,<5
+lxml>=5,<7
+charset-normalizer>=3,<4
+tiktoken>=0.7
+# search
+fastembed>=0.5
+qdrant-client>=1.12
+rank-bm25>=0.2.2
+# answers
+openai>=1.40
+pydantic>=2,<3
+python-dotenv>=1,<2
+# network: on some computers the certificate store of Python rejects Hugging Face; src/search.py uses the system store
+truststore>=0.9

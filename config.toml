@@ -1,0 +1,37 @@
+# Settings of the answers (step 3) and of the judge of the evals (step 4). The search itself is configured in src/search.py.
+
+# The bot. claude-haiku-5.5 was chosen on 2026-12-09 after the comparison with gpt-4o-mini on the testset
+# (NOTES.md, results/eval_*_v1-*-x3.*): the same pass rate, but it names conflicts between sources and puts the labels [S#].
+[llm]
+model = "anthropic/claude-haiku-5.5"
+base_url = "https://openrouter.ai/api/v1"
+api_key_env = "OPENROUTER_API_KEY"
+# no `temperature` on purpose: haiku-5.5 does not accept the parameter (OpenRouter answers 404 when parameters are required)
+max_tokens = 500
+timeout_s = 60
+max_retries = 2
+price_in_per_1m = 0.10      # USD per 1M tokens: OpenRouter list of 2026-12-09
+price_out_per_1m = 0.50
+# require_parameters: route only to providers that support every parameter we send (structured output).
+# reasoning off: haiku-5.5 can think, and the hidden reasoning would use up max_tokens and leave the answer empty.
+extra_body = { provider = { require_parameters = true }, reasoning = { enabled = false } }
+
+# The judge of the evals: a model of another family than the bot, so that it does not grade its own style.
+[judge]
+model = "openai/gpt-4o-mini"
+base_url = "https://openrouter.ai/api/v1"
+api_key_env = "OPENROUTER_API_KEY"
+temperature = 0.0
+max_tokens = 1000           # a long answer has many claims for the groundedness check
+timeout_s = 60
+max_retries = 2
+price_in_per_1m = 0.15      # USD per 1M tokens: OpenAI list price (OpenRouter passes it through)
+price_out_per_1m = 0.60
+extra_body = { provider = { require_parameters = true } }
+
+[rag]
+retrieval = "hybrid+rerank"     # one of: vector, bm25, hybrid, hybrid+rerank (see results/search_metrics.md)
+k = 5                           # how many chunks the search returns
+context_budget_tokens = 2500    # the sources put into the prompt never take more than this; counted with the o200k tokenizer of OpenAI, claude counts about 55 % more
+default_as_of = 1921            # the period assumed when the question names none: Acts in force by this year
+prompt_version = "v1"           # prompts/<version>/system.txt, described in prompts/CHANGELOG.md

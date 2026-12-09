@@ -1,0 +1,3274 @@
+{
+ "top": 10,
+ "as_of": 1921,
+ "tables": {
+  "structural": {
+   "vector": {
+    "r01": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      4
+     ],
+     "top": [
+      "tna/history_of_lgbtq_rights#30",
+      "tna/history_of_lgbtq_rights#7",
+      "wikipedia/criminal_law_amendment_act_1885#1",
+      "wikipedia/sexual_offences_act_1967#9",
+      "parliament/sexual_behaviour_19th_century#2"
+     ]
+    },
+    "r02": {
+     "ranks": [
+      2
+     ],
+     "first": 2,
+     "groups": 1,
+     "right_chunks": [
+      3
+     ],
+     "top": [
+      "wikipedia/criminal_law_amendment_act_1885#1",
+      "parliament/sexual_behaviour_19th_century#2",
+      "wikipedia/criminal_law_amendment_act_1885#7",
+      "legislation/1885_criminal_law_amendment__original#13",
+      "legislation/1885_criminal_law_amendment__original#7"
+     ]
+    },
+    "r03": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      1
+     ],
+     "top": [
+      "wikipedia/labouchere_amendment#0",
+      "wikipedia/labouchere_amendment#5",
+      "wikipedia/labouchere_amendment#4",
+      "wikipedia/labouchere_amendment#3",
+      "tna/history_of_lgbtq_rights#28"
+     ]
+    },
+    "r04": {
+     "ranks": [
+      1,
+      3
+     ],
+     "first": 1,
+     "groups": 2,
+     "right_chunks": [
+      3,
+      1
+     ],
+     "top": [
+      "hansard/commons_1921_aug_04_clause-2-age-of-girl#38",
+      "legislation/1885_criminal_law_amendment__original#14",
+      "legislation/1922_criminal_law_amendment__original#2",
+      "legislation/1912_criminal_law_amendment__original#2",
+      "legislation/1885_criminal_law_amendment__original#1"
+     ]
+    },
+    "r05": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      1
+     ],
+     "top": [
+      "legislation/1967_sexual_offences__original#9",
+      "wikipedia/sexual_offences_act_1967#0",
+      "wikipedia/labouchere_amendment#0",
+      "wikipedia/criminal_law_amendment_act_1885#6",
+      "legislation/1967_sexual_offences__original#2"
+     ]
+    },
+    "r06": {
+     "ranks": [
+      null
+     ],
+     "first": null,
+     "groups": 1,
+     "right_chunks": [
+      1
+     ],
+     "top": [
+      "legislation/1967_sexual_offences__original#9",
+      "wikipedia/sexual_offences_act_1967#0",
+      "wikipedia/labouchere_amendment#0",
+      "hansard/commons_1922_jul_25_criminal-law-amendment-bill#69",
+      "hansard/lords_1921_aug_15_commons-amendment-2#0"
+     ]
+    },
+    "r07": {
+     "ranks": [
+      3
+     ],
+     "first": 3,
+     "groups": 1,
+     "right_chunks": [
+      1
+     ],
+     "top": [
+      "tna/queer_classified_adverts_1920s#0",
+      "tna/blog_bohemian_queer_1920s#1",
+      "trove/trove_63193084_corrected_paragraphs#1",
+      "tna/queer_classified_adverts_1920s#8",
+      "tna/queer_classified_adverts_1920s#1"
+     ]
+    },
+    "r08": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      2
+     ],
+     "top": [
+      "trove/trove_63193084_corrected_paragraphs#3",
+      "trove/trove_63193084_corrected_paragraphs#1",
+      "hansard/commons_1921_aug_04_clause-2-age-of-girl#19",
+      "hansard/commons_1921_aug_04_clause-2-age-of-girl#50",
+      "hansard/commons_1921_aug_04_clause-2-age-of-girl#20"
+     ]
+    },
+    "r09": {
+     "ranks": [
+      null
+     ],
+     "first": null,
+     "groups": 1,
+     "right_chunks": [
+      1
+     ],
+     "top": [
+      "tna/queer_classified_adverts_1920s#5",
+      "wikipedia/personal_advertisement#0",
+      "wikipedia/personal_advertisement#8",
+      "tna/blog_bohemian_queer_1920s#2",
+      "wikipedia/personal_advertisement#12"
+     ]
+    },
+    "r10": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      3
+     ],
+     "top": [
+      "parliament/changes_in_divorce#1",
+      "parliament/obtaining_a_divorce#1",
+      "legislation/1923_matrimonial_causes__original#1",
+      "legislation/1857_matrimonial_causes__original#25",
+      "parliament/wedlock_or_deadlock#0"
+     ]
+    },
+    "r11": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      2
+     ],
+     "top": [
+      "legislation/1919_sex_disqualification_removal__original#1",
+      "legislation/1919_sex_disqualification_removal__enacted#1",
+      "wikipedia/surplus_women#3",
+      "wikipedia/surplus_women#2",
+      "hansard/commons_1921_aug_04_clause-2-age-of-girl#20"
+     ]
+    },
+    "r12": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      2
+     ],
+     "top": [
+      "gutenberg/carpenter_intermediate_sex_53763#10",
+      "gutenberg/carpenter_intermediate_sex_53763#116",
+      "gutenberg/carpenter_intermediate_sex_53763#26",
+      "gutenberg/carpenter_intermediate_sex_53763#22",
+      "gutenberg/carpenter_intermediate_sex_53763#7"
+     ]
+    },
+    "r13": {
+     "ranks": [
+      2
+     ],
+     "first": 2,
+     "groups": 1,
+     "right_chunks": [
+      2
+     ],
+     "top": [
+      "legislation/1967_sexual_offences__original#7",
+      "legislation/1898_vagrancy__original#1",
+      "wikipedia/vagrancy_act_1898#0",
+      "legislation/1885_criminal_law_amendment__original#14",
+      "legislation/1912_criminal_law_amendment__original#6"
+     ]
+    },
+    "r14": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      3
+     ],
+     "top": [
+      "tna/history_of_lgbtq_rights#7",
+      "hansard/lords_1921_aug_15_commons-amendment-2#0",
+      "hansard/commons_1921_aug_04_clause-2-age-of-girl#6",
+      "hansard/commons_1921_aug_04_clause-2-age-of-girl#13",
+      "hansard/commons_1921_aug_04_clause-2-age-of-girl#44"
+     ]
+    },
+    "r15": {
+     "ranks": [
+      null
+     ],
+     "first": null,
+     "groups": 1,
+     "right_chunks": [
+      4
+     ],
+     "top": [
+      "tna/queer_classified_adverts_1920s#1",
+      "tna/queer_classified_adverts_1920s#2",
+      "tna/blog_bohemian_queer_1920s#2",
+      "gutenberg/carpenter_loves_coming_of_age_63081#128",
+      "tna/queer_classified_adverts_1920s#9"
+     ]
+    },
+    "r16": {
+     "ranks": [
+      null,
+      1
+     ],
+     "first": 1,
+     "groups": 2,
+     "right_chunks": [
+      2,
+      5
+     ],
+     "top": [
+      "tna/history_of_lgbtq_rights#26",
+      "gutenberg/carpenter_loves_coming_of_age_63081#108",
+      "gutenberg/carpenter_loves_coming_of_age_63081#104",
+      "gutenberg/carpenter_loves_coming_of_age_63081#105",
+      "gutenberg/carpenter_intermediate_sex_53763#95"
+     ]
+    },
+    "r17": {
+     "ranks": [
+      4,
+      4
+     ],
+     "first": 4,
+     "groups": 2,
+     "right_chunks": [
+      2,
+      4
+     ],
+     "top": [
+      "tna/queer_classified_adverts_1920s#0",
+      "trove/trove_63193084_corrected_paragraphs#1",
+      "tna/blog_bohemian_queer_1920s#1",
+      "tna/blog_ernie_and_geof#4",
+      "tna/blog_ernie_and_geof#6"
+     ]
+    },
+    "r18": {
+     "ranks": [
+      null,
+      null
+     ],
+     "first": null,
+     "groups": 2,
+     "right_chunks": [
+      3,
+      1
+     ],
+     "top": [
+      "trove/trove_63193084_corrected_paragraphs#1",
+      "trove/trove_63193084_corrected_paragraphs#3",
+      "hansard/commons_1922_jul_05_criminal-law-amendment-bill#27",
+      "tna/blog_ernie_and_geof#4",
+      "hansard/commons_1922_jul_25_criminal-law-amendment-bill#91"
+     ]
+    },
+    "r19": {
+     "ranks": [
+      4
+     ],
+     "first": 4,
+     "groups": 1,
+     "right_chunks": [
+      4
+     ],
+     "top": [
+      "tna/blog_bohemian_queer_1920s#1",
+      "tna/queer_classified_adverts_1920s#0",
+      "tna/queer_classified_adverts_1920s#1",
+      "wikipedia/personal_advertisement#4",
+      "tna/queer_classified_adverts_1920s#2"
+     ]
+    },
+    "r20": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      3
+     ],
+     "top": [
+      "wikipedia/personal_advertisement#12",
+      "wikipedia/personal_advertisement#2",
+      "wikipedia/personal_advertisement#8",
+      "wikipedia/personal_advertisement#0",
+      "wikipedia/personal_advertisement#1"
+     ]
+    },
+    "r21": {
+     "ranks": [
+      8
+     ],
+     "first": 8,
+     "groups": 1,
+     "right_chunks": [
+      3
+     ],
+     "top": [
+      "parliament/relationships_key_dates#0",
+      "parliament/changes_in_divorce#1",
+      "parliament/relationships_key_dates#1",
+      "tna/history_of_lgbtq_rights#4",
+      "tna/history_of_lgbtq_rights#31"
+     ]
+    }
+   },
+   "bm25": {
+    "r01": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      4
+     ],
+     "top": [
+      "tna/history_of_lgbtq_rights#30",
+      "tna/history_of_lgbtq_rights#7",
+      "hansard/lords_1921_aug_15_commons-amendment-2#10",
+      "wikipedia/criminal_law_amendment_act_1885#0",
+      "parliament/marriage_divorce_sexuality#1"
+     ]
+    },
+    "r02": {
+     "ranks": [
+      null
+     ],
+     "first": null,
+     "groups": 1,
+     "right_chunks": [
+      3
+     ],
+     "top": [
+      "hansard/commons_1922_jul_25_criminal-law-amendment-bill#73",
+      "hansard/commons_1922_jul_25_criminal-law-amendment-bill#56",
+      "hansard/commons_1922_jul_25_criminal-law-amendment-bill#83",
+      "hansard/commons_1922_jul_25_criminal-law-amendment-bill#65",
+      "hansard/commons_1922_jul_05_criminal-law-amendment-bill#70"
+     ]
+    },
+    "r03": {
+     "ranks": [
+      3
+     ],
+     "first": 3,
+     "groups": 1,
+     "right_chunks": [
+      1
+     ],
+     "top": [
+      "wikipedia/labouchere_amendment#4",
+      "wikipedia/labouchere_amendment#1",
+      "wikipedia/labouchere_amendment#0",
+      "wikipedia/labouchere_amendment#3",
+      "wikipedia/labouchere_amendment#8"
+     ]
+    },
+    "r04": {
+     "ranks": [
+      1,
+      null
+     ],
+     "first": 1,
+     "groups": 2,
+     "right_chunks": [
+      3,
+      1
+     ],
+     "top": [
+      "legislation/1885_criminal_law_amendment__original#14",
+      "parliament/changes_in_divorce#1",
+      "hansard/commons_1921_aug_04_clause-2-age-of-girl#38",
+      "wikipedia/labouchere_amendment#4",
+      "legislation/1885_criminal_law_amendment__original#8"
+     ]
+    },
+    "r05": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      1
+     ],
+     "top": [
+      "legislation/1967_sexual_offences__original#9",
+      "hansard/commons_1921_aug_04_criminal-law-amendment-bill#0",
+      "wikipedia/criminal_law_amendment_act_1885#6",
+      "legislation/1967_sexual_offences__original#10",
+      "legislation/1967_sexual_offences__original#6"
+     ]
+    },
+    "r06": {
+     "ranks": [
+      null
+     ],
+     "first": null,
+     "groups": 1,
+     "right_chunks": [
+      1
+     ],
+     "top": [
+      "legislation/1967_sexual_offences__original#9",
+      "wikipedia/sexual_offences_act_1967#5",
+      "wikipedia/labouchere_amendment#9",
+      "legislation/1967_sexual_offences__original#10",
+      "wikipedia/sexual_offences_act_1967#9"
+     ]
+    },
+    "r07": {
+     "ranks": [
+      9
+     ],
+     "first": 9,
+     "groups": 1,
+     "right_chunks": [
+      1
+     ],
+     "top": [
+      "tna/blog_ernie_and_geof#5",
+      "tna/queer_classified_adverts_1920s#1",
+      "tna/queer_classified_adverts_1920s#0",
+      "tna/queer_classified_adverts_1920s#8",
+      "tna/queer_classified_adverts_1920s#2"
+     ]
+    },
+    "r08": {
+     "ranks": [
+      2
+     ],
+     "first": 2,
+     "groups": 1,
+     "right_chunks": [
+      2
+     ],
+     "top": [
+      "hansard/commons_1921_aug_04_clause-2-age-of-girl#19",
+      "trove/trove_63193084_corrected_paragraphs#3",
+      "tna/blog_ernie_and_geof#4",
+      "legislation/1857_matrimonial_causes__original#34",
+      "hansard/commons_1921_aug_04_clause-2-age-of-girl#39"
+     ]
+    },
+    "r09": {
+     "ranks": [
+      4
+     ],
+     "first": 4,
+     "groups": 1,
+     "right_chunks": [
+      1
+     ],
+     "top": [
+      "tna/queer_classified_adverts_1920s#5",
+      "wikipedia/vagrancy_act_1898#4",
+      "tna/blog_bohemian_queer_1920s#4",
+      "tna/queer_classified_adverts_1920s#8",
+      "tna/blog_bohemian_queer_1920s#3"
+     ]
+    },
+    "r10": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      3
+     ],
+     "top": [
+      "parliament/changes_in_divorce#1",
+      "legislation/1857_matrimonial_causes__original#25",
+      "legislation/1923_matrimonial_causes__original#1",
+      "legislation/1923_matrimonial_causes__original#2",
+      "legislation/1857_matrimonial_causes__original#13"
+     ]
+    },
+    "r11": {
+     "ranks": [
+      null
+     ],
+     "first": null,
+     "groups": 1,
+     "right_chunks": [
+      2
+     ],
+     "top": [
+      "wikipedia/surplus_women#3",
+      "wikipedia/surplus_women#1",
+      "parliament/changes_in_divorce#1",
+      "parliament/marriage_divorce_sexuality#1",
+      "wikipedia/surplus_women#2"
+     ]
+    },
+    "r12": {
+     "ranks": [
+      null
+     ],
+     "first": null,
+     "groups": 1,
+     "right_chunks": [
+      2
+     ],
+     "top": [
+      "wikipedia/edward_carpenter#1",
+      "wikipedia/edward_carpenter#9",
+      "wikipedia/edward_carpenter#0",
+      "wikipedia/edward_carpenter#8",
+      "wikipedia/edward_carpenter#2"
+     ]
+    },
+    "r13": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      2
+     ],
+     "top": [
+      "legislation/1898_vagrancy__original#1",
+      "wikipedia/vagrancy_act_1898#0",
+      "hansard/commons_1922_jul_25_criminal-law-amendment-bill#24",
+      "hansard/commons_1922_jul_25_criminal-law-amendment-bill#43",
+      "legislation/1912_criminal_law_amendment__original#6"
+     ]
+    },
+    "r14": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      3
+     ],
+     "top": [
+      "tna/history_of_lgbtq_rights#7",
+      "hansard/commons_1922_jul_05_criminal-law-amendment-bill#90",
+      "hansard/commons_1922_jul_25_criminal-law-amendment-bill#12",
+      "wikipedia/labouchere_amendment#3",
+      "tna/history_of_lgbtq_rights#30"
+     ]
+    },
+    "r15": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      4
+     ],
+     "top": [
+      "tna/history_of_lgbtq_rights#7",
+      "tna/history_of_lgbtq_rights#31",
+      "tna/queer_classified_adverts_1920s#9",
+      "tna/history_of_lgbtq_rights#30",
+      "tna/queer_classified_adverts_1920s#1"
+     ]
+    },
+    "r16": {
+     "ranks": [
+      null,
+      1
+     ],
+     "first": 1,
+     "groups": 2,
+     "right_chunks": [
+      2,
+      5
+     ],
+     "top": [
+      "tna/history_of_lgbtq_rights#30",
+      "tna/history_of_lgbtq_rights#7",
+      "gutenberg/carpenter_loves_coming_of_age_63081#149",
+      "parliament/relationships_key_dates#1",
+      "tna/history_of_lgbtq_rights#24"
+     ]
+    },
+    "r17": {
+     "ranks": [
+      9,
+      9
+     ],
+     "first": 9,
+     "groups": 2,
+     "right_chunks": [
+      2,
+      4
+     ],
+     "top": [
+      "trove/trove_63193084_corrected_paragraphs#1",
+      "tna/blog_bohemian_queer_1920s#1",
+      "tna/blog_ernie_and_geof#1",
+      "tna/queer_classified_adverts_1920s#2",
+      "tna/queer_classified_adverts_1920s#6"
+     ]
+    },
+    "r18": {
+     "ranks": [
+      5,
+      null
+     ],
+     "first": 5,
+     "groups": 2,
+     "right_chunks": [
+      3,
+      1
+     ],
+     "top": [
+      "tna/blog_bohemian_queer_1920s#5",
+      "tna/queer_classified_adverts_1920s#10",
+      "tna/blog_bohemian_queer_1920s#1",
+      "tna/blog_ernie_and_geof#1",
+      "trove/trove_63193084_corrected_paragraphs#0"
+     ]
+    },
+    "r19": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      4
+     ],
+     "top": [
+      "wikipedia/personal_advertisement#4",
+      "tna/blog_bohemian_queer_1920s#1",
+      "tna/queer_classified_adverts_1920s#0",
+      "tna/blog_ernie_and_geof#1",
+      "tna/queer_classified_adverts_1920s#1"
+     ]
+    },
+    "r20": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      3
+     ],
+     "top": [
+      "wikipedia/personal_advertisement#12",
+      "tna/queer_classified_adverts_1920s#2",
+      "tna/queer_classified_adverts_1920s#8",
+      "gutenberg/carpenter_intermediate_sex_53763#123",
+      "wikipedia/personal_advertisement#6"
+     ]
+    },
+    "r21": {
+     "ranks": [
+      null
+     ],
+     "first": null,
+     "groups": 1,
+     "right_chunks": [
+      3
+     ],
+     "top": [
+      "tna/history_of_lgbtq_rights#33",
+      "legislation/1857_matrimonial_causes__original#13",
+      "tna/history_of_lgbtq_rights#36",
+      "legislation/1857_matrimonial_causes__original#14",
+      "gutenberg/carpenter_loves_coming_of_age_63081#131"
+     ]
+    }
+   },
+   "hybrid": {
+    "r01": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      4
+     ],
+     "top": [
+      "tna/history_of_lgbtq_rights#30",
+      "tna/history_of_lgbtq_rights#7",
+      "hansard/commons_1922_jul_05_criminal-law-amendment-bill#57",
+      "wikipedia/criminal_law_amendment_act_1885#1",
+      "hansard/lords_1921_aug_15_commons-amendment-2#10"
+     ]
+    },
+    "r02": {
+     "ranks": [
+      6
+     ],
+     "first": 6,
+     "groups": 1,
+     "right_chunks": [
+      3
+     ],
+     "top": [
+      "wikipedia/criminal_law_amendment_act_1885#1",
+      "hansard/commons_1921_aug_04_clause-2-age-of-girl#22",
+      "hansard/commons_1922_jul_25_criminal-law-amendment-bill#0",
+      "hansard/commons_1921_aug_04_clause-2-age-of-girl#2",
+      "hansard/commons_1922_jul_25_criminal-law-amendment-bill#73"
+     ]
+    },
+    "r03": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      1
+     ],
+     "top": [
+      "wikipedia/labouchere_amendment#0",
+      "wikipedia/labouchere_amendment#4",
+      "wikipedia/labouchere_amendment#3",
+      "wikipedia/labouchere_amendment#5",
+      "wikipedia/labouchere_amendment#1"
+     ]
+    },
+    "r04": {
+     "ranks": [
+      1,
+      6
+     ],
+     "first": 1,
+     "groups": 2,
+     "right_chunks": [
+      3,
+      1
+     ],
+     "top": [
+      "legislation/1885_criminal_law_amendment__original#14",
+      "hansard/commons_1921_aug_04_clause-2-age-of-girl#38",
+      "legislation/1885_criminal_law_amendment__original#1",
+      "legislation/1885_criminal_law_amendment__original#8",
+      "parliament/changes_in_divorce#1"
+     ]
+    },
+    "r05": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      1
+     ],
+     "top": [
+      "legislation/1967_sexual_offences__original#9",
+      "wikipedia/criminal_law_amendment_act_1885#6",
+      "legislation/1967_sexual_offences__original#2",
+      "wikipedia/labouchere_amendment#0",
+      "wikipedia/labouchere_amendment#5"
+     ]
+    },
+    "r06": {
+     "ranks": [
+      null
+     ],
+     "first": null,
+     "groups": 1,
+     "right_chunks": [
+      1
+     ],
+     "top": [
+      "legislation/1967_sexual_offences__original#9",
+      "wikipedia/labouchere_amendment#5",
+      "hansard/commons_1921_aug_04_criminal-law-amendment-bill#0",
+      "legislation/1967_sexual_offences__original#2",
+      "wikipedia/labouchere_amendment#0"
+     ]
+    },
+    "r07": {
+     "ranks": [
+      4
+     ],
+     "first": 4,
+     "groups": 1,
+     "right_chunks": [
+      1
+     ],
+     "top": [
+      "tna/queer_classified_adverts_1920s#0",
+      "tna/queer_classified_adverts_1920s#1",
+      "tna/queer_classified_adverts_1920s#8",
+      "trove/trove_63193084_corrected_paragraphs#1",
+      "tna/queer_classified_adverts_1920s#9"
+     ]
+    },
+    "r08": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      2
+     ],
+     "top": [
+      "trove/trove_63193084_corrected_paragraphs#3",
+      "hansard/commons_1921_aug_04_clause-2-age-of-girl#19",
+      "tna/blog_ernie_and_geof#4",
+      "trove/trove_63193084_corrected_paragraphs#1",
+      "hansard/commons_1921_aug_04_clause-2-age-of-girl#50"
+     ]
+    },
+    "r09": {
+     "ranks": [
+      4
+     ],
+     "first": 4,
+     "groups": 1,
+     "right_chunks": [
+      1
+     ],
+     "top": [
+      "tna/queer_classified_adverts_1920s#5",
+      "wikipedia/vagrancy_act_1898#4",
+      "tna/blog_bohemian_queer_1920s#4",
+      "tna/queer_classified_adverts_1920s#8",
+      "tna/queer_classified_adverts_1920s#2"
+     ]
+    },
+    "r10": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      3
+     ],
+     "top": [
+      "parliament/changes_in_divorce#1",
+      "legislation/1857_matrimonial_causes__original#25",
+      "legislation/1923_matrimonial_causes__original#1",
+      "parliament/obtaining_a_divorce#1",
+      "legislation/1857_matrimonial_causes__original#13"
+     ]
+    },
+    "r11": {
+     "ranks": [
+      4
+     ],
+     "first": 4,
+     "groups": 1,
+     "right_chunks": [
+      2
+     ],
+     "top": [
+      "wikipedia/surplus_women#3",
+      "wikipedia/surplus_women#1",
+      "wikipedia/surplus_women#2",
+      "legislation/1919_sex_disqualification_removal__original#1",
+      "legislation/1919_sex_disqualification_removal__original#5"
+     ]
+    },
+    "r12": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      2
+     ],
+     "top": [
+      "gutenberg/carpenter_intermediate_sex_53763#10",
+      "wikipedia/edward_carpenter#1",
+      "gutenberg/carpenter_intermediate_sex_53763#116",
+      "wikipedia/edward_carpenter#9",
+      "gutenberg/carpenter_intermediate_sex_53763#26"
+     ]
+    },
+    "r13": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      2
+     ],
+     "top": [
+      "legislation/1898_vagrancy__original#1",
+      "wikipedia/vagrancy_act_1898#0",
+      "legislation/1967_sexual_offences__original#7",
+      "legislation/1912_criminal_law_amendment__original#6",
+      "hansard/commons_1922_jul_25_criminal-law-amendment-bill#24"
+     ]
+    },
+    "r14": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      3
+     ],
+     "top": [
+      "tna/history_of_lgbtq_rights#7",
+      "hansard/lords_1921_aug_15_commons-amendment-2#0",
+      "tna/history_of_lgbtq_rights#30",
+      "hansard/commons_1922_jul_05_criminal-law-amendment-bill#59",
+      "hansard/commons_1921_aug_04_clause-2-age-of-girl#27"
+     ]
+    },
+    "r15": {
+     "ranks": [
+      5
+     ],
+     "first": 5,
+     "groups": 1,
+     "right_chunks": [
+      4
+     ],
+     "top": [
+      "tna/queer_classified_adverts_1920s#1",
+      "tna/history_of_lgbtq_rights#31",
+      "tna/queer_classified_adverts_1920s#9",
+      "tna/queer_classified_adverts_1920s#2",
+      "tna/history_of_lgbtq_rights#7"
+     ]
+    },
+    "r16": {
+     "ranks": [
+      null,
+      2
+     ],
+     "first": 2,
+     "groups": 2,
+     "right_chunks": [
+      2,
+      5
+     ],
+     "top": [
+      "tna/history_of_lgbtq_rights#24",
+      "tna/history_of_lgbtq_rights#30",
+      "tna/history_of_lgbtq_rights#26",
+      "gutenberg/carpenter_loves_coming_of_age_63081#88",
+      "gutenberg/carpenter_loves_coming_of_age_63081#108"
+     ]
+    },
+    "r17": {
+     "ranks": [
+      3,
+      3
+     ],
+     "first": 3,
+     "groups": 2,
+     "right_chunks": [
+      2,
+      4
+     ],
+     "top": [
+      "trove/trove_63193084_corrected_paragraphs#1",
+      "tna/blog_bohemian_queer_1920s#1",
+      "tna/blog_ernie_and_geof#4",
+      "tna/queer_classified_adverts_1920s#2",
+      "tna/queer_classified_adverts_1920s#0"
+     ]
+    },
+    "r18": {
+     "ranks": [
+      10,
+      null
+     ],
+     "first": 10,
+     "groups": 2,
+     "right_chunks": [
+      3,
+      1
+     ],
+     "top": [
+      "tna/blog_ernie_and_geof#4",
+      "trove/trove_63193084_corrected_paragraphs#1",
+      "tna/blog_bohemian_queer_1920s#5",
+      "trove/trove_63193084_corrected_paragraphs#3",
+      "tna/queer_classified_adverts_1920s#10"
+     ]
+    },
+    "r19": {
+     "ranks": [
+      2
+     ],
+     "first": 2,
+     "groups": 1,
+     "right_chunks": [
+      4
+     ],
+     "top": [
+      "tna/blog_bohemian_queer_1920s#1",
+      "wikipedia/personal_advertisement#4",
+      "tna/queer_classified_adverts_1920s#0",
+      "tna/queer_classified_adverts_1920s#1",
+      "tna/blog_bohemian_queer_1920s#3"
+     ]
+    },
+    "r20": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      3
+     ],
+     "top": [
+      "wikipedia/personal_advertisement#12",
+      "wikipedia/personal_advertisement#2",
+      "wikipedia/personal_advertisement#6",
+      "tna/queer_classified_adverts_1920s#2",
+      "wikipedia/personal_advertisement#8"
+     ]
+    },
+    "r21": {
+     "ranks": [
+      null
+     ],
+     "first": null,
+     "groups": 1,
+     "right_chunks": [
+      3
+     ],
+     "top": [
+      "parliament/changes_in_divorce#1",
+      "parliament/relationships_key_dates#0",
+      "tna/history_of_lgbtq_rights#33",
+      "legislation/1857_matrimonial_causes__original#13",
+      "parliament/relationships_key_dates#1"
+     ]
+    }
+   },
+   "hybrid+rerank": {
+    "r01": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      4
+     ],
+     "top": [
+      "tna/history_of_lgbtq_rights#30",
+      "tna/history_of_lgbtq_rights#7",
+      "parliament/marriage_divorce_sexuality#1",
+      "hansard/commons_1922_jul_05_criminal-law-amendment-bill#57",
+      "parliament/sexual_behaviour_19th_century#2"
+     ]
+    },
+    "r02": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      3
+     ],
+     "top": [
+      "parliament/sexual_behaviour_19th_century#2",
+      "wikipedia/criminal_law_amendment_act_1885#1",
+      "wikipedia/criminal_law_amendment_act_1885#7",
+      "legislation/1885_criminal_law_amendment__original#7",
+      "wikipedia/criminal_law_amendment_act_1885#0"
+     ]
+    },
+    "r03": {
+     "ranks": [
+      2
+     ],
+     "first": 2,
+     "groups": 1,
+     "right_chunks": [
+      1
+     ],
+     "top": [
+      "wikipedia/labouchere_amendment#5",
+      "wikipedia/labouchere_amendment#0",
+      "wikipedia/labouchere_amendment#6",
+      "wikipedia/labouchere_amendment#4",
+      "wikipedia/labouchere_amendment#8"
+     ]
+    },
+    "r04": {
+     "ranks": [
+      1,
+      2
+     ],
+     "first": 1,
+     "groups": 2,
+     "right_chunks": [
+      3,
+      1
+     ],
+     "top": [
+      "hansard/commons_1921_aug_04_clause-2-age-of-girl#38",
+      "legislation/1922_criminal_law_amendment__original#2",
+      "legislation/1885_criminal_law_amendment__original#14",
+      "parliament/changes_in_divorce#1",
+      "legislation/1912_criminal_law_amendment__original#2"
+     ]
+    },
+    "r05": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      1
+     ],
+     "top": [
+      "legislation/1967_sexual_offences__original#9",
+      "legislation/1967_sexual_offences__original#10",
+      "wikipedia/labouchere_amendment#0",
+      "legislation/1967_sexual_offences__original#6",
+      "wikipedia/sexual_offences_act_1967#8"
+     ]
+    },
+    "r06": {
+     "ranks": [
+      null
+     ],
+     "first": null,
+     "groups": 1,
+     "right_chunks": [
+      1
+     ],
+     "top": [
+      "legislation/1967_sexual_offences__original#9",
+      "legislation/1967_sexual_offences__original#10",
+      "wikipedia/labouchere_amendment#0",
+      "legislation/1967_sexual_offences__original#6",
+      "legislation/1967_sexual_offences__original#2"
+     ]
+    },
+    "r07": {
+     "ranks": [
+      9
+     ],
+     "first": 9,
+     "groups": 1,
+     "right_chunks": [
+      1
+     ],
+     "top": [
+      "tna/queer_classified_adverts_1920s#2",
+      "tna/queer_classified_adverts_1920s#1",
+      "tna/queer_classified_adverts_1920s#0",
+      "tna/queer_classified_adverts_1920s#8",
+      "tna/blog_ernie_and_geof#5"
+     ]
+    },
+    "r08": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      2
+     ],
+     "top": [
+      "trove/trove_63193084_corrected_paragraphs#3",
+      "trove/trove_63193084_corrected_paragraphs#0",
+      "tna/blog_ernie_and_geof#4",
+      "hansard/commons_1921_aug_04_clause-2-age-of-girl#19",
+      "tna/queer_classified_adverts_1920s#8"
+     ]
+    },
+    "r09": {
+     "ranks": [
+      4
+     ],
+     "first": 4,
+     "groups": 1,
+     "right_chunks": [
+      1
+     ],
+     "top": [
+      "tna/queer_classified_adverts_1920s#5",
+      "tna/blog_bohemian_queer_1920s#4",
+      "wikipedia/vagrancy_act_1898#4",
+      "tna/queer_classified_adverts_1920s#8",
+      "tna/blog_bohemian_queer_1920s#2"
+     ]
+    },
+    "r10": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      3
+     ],
+     "top": [
+      "parliament/changes_in_divorce#1",
+      "legislation/1923_matrimonial_causes__original#2",
+      "legislation/1923_matrimonial_causes__original#1",
+      "parliament/obtaining_a_divorce#1",
+      "parliament/wedlock_or_deadlock#0"
+     ]
+    },
+    "r11": {
+     "ranks": [
+      6
+     ],
+     "first": 6,
+     "groups": 1,
+     "right_chunks": [
+      2
+     ],
+     "top": [
+      "wikipedia/surplus_women#3",
+      "parliament/changes_in_divorce#1",
+      "wikipedia/surplus_women#1",
+      "wikipedia/surplus_women#2",
+      "parliament/marriage_divorce_sexuality#1"
+     ]
+    },
+    "r12": {
+     "ranks": [
+      5
+     ],
+     "first": 5,
+     "groups": 1,
+     "right_chunks": [
+      2
+     ],
+     "top": [
+      "wikipedia/edward_carpenter#6",
+      "wikipedia/edward_carpenter#0",
+      "wikipedia/edward_carpenter#12",
+      "gutenberg/carpenter_intermediate_sex_53763#7",
+      "gutenberg/carpenter_intermediate_sex_53763#10"
+     ]
+    },
+    "r13": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      2
+     ],
+     "top": [
+      "wikipedia/vagrancy_act_1898#0",
+      "legislation/1967_sexual_offences__original#7",
+      "legislation/1912_criminal_law_amendment__original#6",
+      "legislation/1898_vagrancy__original#1",
+      "wikipedia/vagrancy_act_1898#6"
+     ]
+    },
+    "r14": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      3
+     ],
+     "top": [
+      "tna/history_of_lgbtq_rights#7",
+      "tna/history_of_lgbtq_rights#30",
+      "hansard/lords_1921_aug_15_commons-amendment-2#0",
+      "hansard/commons_1921_aug_04_clause-2-age-of-girl#6",
+      "hansard/commons_1922_jul_25_criminal-law-amendment-bill#12"
+     ]
+    },
+    "r15": {
+     "ranks": [
+      3
+     ],
+     "first": 3,
+     "groups": 1,
+     "right_chunks": [
+      4
+     ],
+     "top": [
+      "gutenberg/carpenter_loves_coming_of_age_63081#128",
+      "tna/history_of_lgbtq_rights#31",
+      "tna/history_of_lgbtq_rights#30",
+      "gutenberg/carpenter_intermediate_sex_53763#34",
+      "gutenberg/carpenter_intermediate_sex_53763#31"
+     ]
+    },
+    "r16": {
+     "ranks": [
+      null,
+      1
+     ],
+     "first": 1,
+     "groups": 2,
+     "right_chunks": [
+      2,
+      5
+     ],
+     "top": [
+      "tna/history_of_lgbtq_rights#30",
+      "tna/history_of_lgbtq_rights#24",
+      "gutenberg/carpenter_loves_coming_of_age_63081#108",
+      "tna/history_of_lgbtq_rights#26",
+      "tna/blog_bohemian_queer_1920s#1"
+     ]
+    },
+    "r17": {
+     "ranks": [
+      1,
+      1
+     ],
+     "first": 1,
+     "groups": 2,
+     "right_chunks": [
+      2,
+      4
+     ],
+     "top": [
+      "tna/queer_classified_adverts_1920s#9",
+      "trove/trove_63193084_corrected_paragraphs#1",
+      "tna/queer_classified_adverts_1920s#0",
+      "tna/blog_ernie_and_geof#6",
+      "tna/blog_bohemian_queer_1920s#1"
+     ]
+    },
+    "r18": {
+     "ranks": [
+      1,
+      null
+     ],
+     "first": 1,
+     "groups": 2,
+     "right_chunks": [
+      3,
+      1
+     ],
+     "top": [
+      "trove/trove_63193084_corrected_paragraphs#0",
+      "tna/queer_classified_adverts_1920s#10",
+      "trove/trove_63193084_corrected_paragraphs#3",
+      "tna/blog_ernie_and_geof#6",
+      "trove/trove_63193084_corrected_paragraphs#1"
+     ]
+    },
+    "r19": {
+     "ranks": [
+      3
+     ],
+     "first": 3,
+     "groups": 1,
+     "right_chunks": [
+      4
+     ],
+     "top": [
+      "tna/blog_bohemian_queer_1920s#1",
+      "tna/queer_classified_adverts_1920s#0",
+      "wikipedia/personal_advertisement#4",
+      "tna/blog_ernie_and_geof#1",
+      "tna/queer_classified_adverts_1920s#1"
+     ]
+    },
+    "r20": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      3
+     ],
+     "top": [
+      "wikipedia/personal_advertisement#12",
+      "wikipedia/personal_advertisement#0",
+      "wikipedia/personal_advertisement#2",
+      "wikipedia/personal_advertisement#6",
+      "wikipedia/personal_advertisement#1"
+     ]
+    },
+    "r21": {
+     "ranks": [
+      5
+     ],
+     "first": 5,
+     "groups": 1,
+     "right_chunks": [
+      3
+     ],
+     "top": [
+      "tna/history_of_lgbtq_rights#4",
+      "tna/history_of_lgbtq_rights#31",
+      "parliament/changes_in_divorce#1",
+      "tna/blog_ernie_and_geof#1",
+      "legislation/1861_offences_against_person__latest#41"
+     ]
+    }
+   }
+  },
+  "structural_as_of": {
+   "vector": {
+    "r16": {
+     "ranks": [
+      null,
+      1
+     ],
+     "first": 1,
+     "groups": 2,
+     "right_chunks": [
+      2,
+      5
+     ],
+     "top": [
+      "tna/history_of_lgbtq_rights#26",
+      "gutenberg/carpenter_loves_coming_of_age_63081#108",
+      "gutenberg/carpenter_loves_coming_of_age_63081#104",
+      "gutenberg/carpenter_loves_coming_of_age_63081#105",
+      "gutenberg/carpenter_intermediate_sex_53763#95"
+     ]
+    },
+    "r17": {
+     "ranks": [
+      4,
+      4
+     ],
+     "first": 4,
+     "groups": 2,
+     "right_chunks": [
+      2,
+      4
+     ],
+     "top": [
+      "tna/queer_classified_adverts_1920s#0",
+      "trove/trove_63193084_corrected_paragraphs#1",
+      "tna/blog_bohemian_queer_1920s#1",
+      "tna/blog_ernie_and_geof#4",
+      "tna/blog_ernie_and_geof#6"
+     ]
+    },
+    "r18": {
+     "ranks": [
+      null,
+      null
+     ],
+     "first": null,
+     "groups": 2,
+     "right_chunks": [
+      3,
+      1
+     ],
+     "top": [
+      "trove/trove_63193084_corrected_paragraphs#1",
+      "trove/trove_63193084_corrected_paragraphs#3",
+      "hansard/commons_1922_jul_05_criminal-law-amendment-bill#27",
+      "tna/blog_ernie_and_geof#4",
+      "hansard/commons_1922_jul_25_criminal-law-amendment-bill#91"
+     ]
+    },
+    "r21": {
+     "ranks": [
+      null
+     ],
+     "first": null,
+     "groups": 1,
+     "right_chunks": [
+      3
+     ],
+     "top": [
+      "parliament/relationships_key_dates#0",
+      "parliament/changes_in_divorce#1",
+      "parliament/relationships_key_dates#1",
+      "tna/history_of_lgbtq_rights#4",
+      "tna/history_of_lgbtq_rights#31"
+     ]
+    }
+   },
+   "bm25": {
+    "r16": {
+     "ranks": [
+      null,
+      1
+     ],
+     "first": 1,
+     "groups": 2,
+     "right_chunks": [
+      2,
+      5
+     ],
+     "top": [
+      "tna/history_of_lgbtq_rights#30",
+      "tna/history_of_lgbtq_rights#7",
+      "gutenberg/carpenter_loves_coming_of_age_63081#149",
+      "parliament/relationships_key_dates#1",
+      "tna/history_of_lgbtq_rights#24"
+     ]
+    },
+    "r17": {
+     "ranks": [
+      9,
+      9
+     ],
+     "first": 9,
+     "groups": 2,
+     "right_chunks": [
+      2,
+      4
+     ],
+     "top": [
+      "trove/trove_63193084_corrected_paragraphs#1",
+      "tna/blog_bohemian_queer_1920s#1",
+      "tna/blog_ernie_and_geof#1",
+      "tna/queer_classified_adverts_1920s#2",
+      "tna/queer_classified_adverts_1920s#6"
+     ]
+    },
+    "r18": {
+     "ranks": [
+      5,
+      null
+     ],
+     "first": 5,
+     "groups": 2,
+     "right_chunks": [
+      3,
+      1
+     ],
+     "top": [
+      "tna/blog_bohemian_queer_1920s#5",
+      "tna/queer_classified_adverts_1920s#10",
+      "tna/blog_bohemian_queer_1920s#1",
+      "tna/blog_ernie_and_geof#1",
+      "trove/trove_63193084_corrected_paragraphs#0"
+     ]
+    },
+    "r21": {
+     "ranks": [
+      null
+     ],
+     "first": null,
+     "groups": 1,
+     "right_chunks": [
+      3
+     ],
+     "top": [
+      "tna/history_of_lgbtq_rights#33",
+      "legislation/1857_matrimonial_causes__original#13",
+      "tna/history_of_lgbtq_rights#36",
+      "legislation/1857_matrimonial_causes__original#14",
+      "gutenberg/carpenter_loves_coming_of_age_63081#131"
+     ]
+    }
+   },
+   "hybrid": {
+    "r16": {
+     "ranks": [
+      null,
+      2
+     ],
+     "first": 2,
+     "groups": 2,
+     "right_chunks": [
+      2,
+      5
+     ],
+     "top": [
+      "tna/history_of_lgbtq_rights#24",
+      "tna/history_of_lgbtq_rights#30",
+      "tna/history_of_lgbtq_rights#26",
+      "gutenberg/carpenter_loves_coming_of_age_63081#88",
+      "gutenberg/carpenter_loves_coming_of_age_63081#108"
+     ]
+    },
+    "r17": {
+     "ranks": [
+      3,
+      3
+     ],
+     "first": 3,
+     "groups": 2,
+     "right_chunks": [
+      2,
+      4
+     ],
+     "top": [
+      "trove/trove_63193084_corrected_paragraphs#1",
+      "tna/blog_bohemian_queer_1920s#1",
+      "tna/blog_ernie_and_geof#4",
+      "tna/queer_classified_adverts_1920s#2",
+      "tna/queer_classified_adverts_1920s#0"
+     ]
+    },
+    "r18": {
+     "ranks": [
+      10,
+      null
+     ],
+     "first": 10,
+     "groups": 2,
+     "right_chunks": [
+      3,
+      1
+     ],
+     "top": [
+      "tna/blog_ernie_and_geof#4",
+      "trove/trove_63193084_corrected_paragraphs#1",
+      "tna/blog_bohemian_queer_1920s#5",
+      "trove/trove_63193084_corrected_paragraphs#3",
+      "tna/queer_classified_adverts_1920s#10"
+     ]
+    },
+    "r21": {
+     "ranks": [
+      null
+     ],
+     "first": null,
+     "groups": 1,
+     "right_chunks": [
+      3
+     ],
+     "top": [
+      "parliament/changes_in_divorce#1",
+      "parliament/relationships_key_dates#0",
+      "tna/history_of_lgbtq_rights#33",
+      "legislation/1857_matrimonial_causes__original#13",
+      "parliament/relationships_key_dates#1"
+     ]
+    }
+   },
+   "hybrid+rerank": {
+    "r16": {
+     "ranks": [
+      null,
+      1
+     ],
+     "first": 1,
+     "groups": 2,
+     "right_chunks": [
+      2,
+      5
+     ],
+     "top": [
+      "tna/history_of_lgbtq_rights#30",
+      "tna/history_of_lgbtq_rights#24",
+      "gutenberg/carpenter_loves_coming_of_age_63081#108",
+      "tna/history_of_lgbtq_rights#26",
+      "tna/blog_bohemian_queer_1920s#1"
+     ]
+    },
+    "r17": {
+     "ranks": [
+      1,
+      1
+     ],
+     "first": 1,
+     "groups": 2,
+     "right_chunks": [
+      2,
+      4
+     ],
+     "top": [
+      "tna/queer_classified_adverts_1920s#9",
+      "trove/trove_63193084_corrected_paragraphs#1",
+      "tna/queer_classified_adverts_1920s#0",
+      "tna/blog_ernie_and_geof#6",
+      "tna/blog_bohemian_queer_1920s#1"
+     ]
+    },
+    "r18": {
+     "ranks": [
+      1,
+      null
+     ],
+     "first": 1,
+     "groups": 2,
+     "right_chunks": [
+      3,
+      1
+     ],
+     "top": [
+      "trove/trove_63193084_corrected_paragraphs#0",
+      "tna/queer_classified_adverts_1920s#10",
+      "trove/trove_63193084_corrected_paragraphs#3",
+      "tna/blog_ernie_and_geof#6",
+      "trove/trove_63193084_corrected_paragraphs#1"
+     ]
+    },
+    "r21": {
+     "ranks": [
+      null
+     ],
+     "first": null,
+     "groups": 1,
+     "right_chunks": [
+      3
+     ],
+     "top": [
+      "tna/history_of_lgbtq_rights#4",
+      "tna/history_of_lgbtq_rights#31",
+      "parliament/changes_in_divorce#1",
+      "tna/blog_ernie_and_geof#1",
+      "tna/history_of_lgbtq_rights#36"
+     ]
+    }
+   }
+  },
+  "fixed": {
+   "vector": {
+    "r01": {
+     "ranks": [
+      4
+     ],
+     "first": 4,
+     "groups": 1,
+     "right_chunks": [
+      5
+     ],
+     "top": [
+      "parliament/sexual_behaviour_19th_century#f0",
+      "wikipedia/criminal_law_amendment_act_1885#f1",
+      "wikipedia/sexual_offences_act_1967#f0",
+      "tna/history_of_lgbtq_rights#f20",
+      "hansard/commons_1922_jul_05_criminal-law-amendment-bill#f65"
+     ]
+    },
+    "r02": {
+     "ranks": [
+      3
+     ],
+     "first": 3,
+     "groups": 1,
+     "right_chunks": [
+      3
+     ],
+     "top": [
+      "legislation/1885_criminal_law_amendment__original#f8",
+      "legislation/1885_criminal_law_amendment__original#f5",
+      "wikipedia/criminal_law_amendment_act_1885#f0",
+      "legislation/1885_criminal_law_amendment__original#f4",
+      "hansard/commons_1921_aug_04_clause-2-age-of-girl#f4"
+     ]
+    },
+    "r03": {
+     "ranks": [
+      3
+     ],
+     "first": 3,
+     "groups": 1,
+     "right_chunks": [
+      1
+     ],
+     "top": [
+      "wikipedia/labouchere_amendment#f6",
+      "wikipedia/labouchere_amendment#f3",
+      "wikipedia/labouchere_amendment#f0",
+      "wikipedia/labouchere_amendment#f5",
+      "hansard/commons_1921_aug_04_clause-2-age-of-girl#f24"
+     ]
+    },
+    "r04": {
+     "ranks": [
+      1,
+      9
+     ],
+     "first": 1,
+     "groups": 2,
+     "right_chunks": [
+      3,
+      2
+     ],
+     "top": [
+      "legislation/1885_criminal_law_amendment__original#f9",
+      "hansard/commons_1921_aug_04_clause-2-age-of-girl#f25",
+      "hansard/commons_1921_aug_04_clause-2-age-of-girl#f24",
+      "hansard/commons_1922_jul_05_criminal-law-amendment-bill#f65",
+      "hansard/commons_1922_jul_25_criminal-law-amendment-bill#f22"
+     ]
+    },
+    "r05": {
+     "ranks": [
+      2
+     ],
+     "first": 2,
+     "groups": 1,
+     "right_chunks": [
+      2
+     ],
+     "top": [
+      "wikipedia/sexual_offences_act_1967#f0",
+      "legislation/1967_sexual_offences__original#f5",
+      "wikipedia/sexual_offences_act_1967#f7",
+      "legislation/1967_sexual_offences__original#f4",
+      "wikipedia/labouchere_amendment#f0"
+     ]
+    },
+    "r06": {
+     "ranks": [
+      null
+     ],
+     "first": null,
+     "groups": 1,
+     "right_chunks": [
+      0
+     ],
+     "top": [
+      "wikipedia/sexual_offences_act_1967#f7",
+      "wikipedia/sexual_offences_act_1967#f0",
+      "wikipedia/labouchere_amendment#f6",
+      "legislation/1967_sexual_offences__original#f5",
+      "wikipedia/criminal_law_amendment_act_1885#f7"
+     ]
+    },
+    "r07": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      1
+     ],
+     "top": [
+      "trove/trove_63193084_corrected_paragraphs#f0",
+      "tna/queer_classified_adverts_1920s#f0",
+      "tna/queer_classified_adverts_1920s#f1",
+      "tna/queer_classified_adverts_1920s#f8",
+      "tna/blog_bohemian_queer_1920s#f0"
+     ]
+    },
+    "r08": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      2
+     ],
+     "top": [
+      "trove/trove_63193084_corrected_paragraphs#f1",
+      "trove/trove_63193084_corrected_paragraphs#f0",
+      "hansard/commons_1921_aug_04_clause-2-age-of-girl#f19",
+      "hansard/commons_1921_aug_04_clause-2-age-of-girl#f12",
+      "hansard/commons_1921_aug_04_clause-2-age-of-girl#f13"
+     ]
+    },
+    "r09": {
+     "ranks": [
+      2
+     ],
+     "first": 2,
+     "groups": 1,
+     "right_chunks": [
+      2
+     ],
+     "top": [
+      "wikipedia/personal_advertisement#f0",
+      "tna/queer_classified_adverts_1920s#f8",
+      "wikipedia/personal_advertisement#f2",
+      "tna/blog_bohemian_queer_1920s#f1",
+      "wikipedia/personal_advertisement#f10"
+     ]
+    },
+    "r10": {
+     "ranks": [
+      2
+     ],
+     "first": 2,
+     "groups": 1,
+     "right_chunks": [
+      3
+     ],
+     "top": [
+      "parliament/obtaining_a_divorce#f0",
+      "legislation/1923_matrimonial_causes__original#f0",
+      "parliament/changes_in_divorce#f0",
+      "legislation/1857_matrimonial_causes__original#f10",
+      "legislation/1857_matrimonial_causes__original#f11"
+     ]
+    },
+    "r11": {
+     "ranks": [
+      3
+     ],
+     "first": 3,
+     "groups": 1,
+     "right_chunks": [
+      2
+     ],
+     "top": [
+      "legislation/1919_sex_disqualification_removal__original#f1",
+      "legislation/1919_sex_disqualification_removal__enacted#f1",
+      "legislation/1919_sex_disqualification_removal__enacted#f0",
+      "wikipedia/surplus_women#f1",
+      "legislation/1919_sex_disqualification_removal__original#f2"
+     ]
+    },
+    "r12": {
+     "ranks": [
+      3
+     ],
+     "first": 3,
+     "groups": 1,
+     "right_chunks": [
+      4
+     ],
+     "top": [
+      "gutenberg/carpenter_intermediate_sex_53763#f0",
+      "gutenberg/carpenter_intermediate_sex_53763#f95",
+      "gutenberg/carpenter_intermediate_sex_53763#f8",
+      "gutenberg/carpenter_intermediate_sex_53763#f96",
+      "gutenberg/carpenter_intermediate_sex_53763#f29"
+     ]
+    },
+    "r13": {
+     "ranks": [
+      2
+     ],
+     "first": 2,
+     "groups": 1,
+     "right_chunks": [
+      2
+     ],
+     "top": [
+      "legislation/1885_criminal_law_amendment__original#f9",
+      "wikipedia/vagrancy_act_1898#f0",
+      "legislation/1898_vagrancy__original#f0",
+      "tna/queer_classified_adverts_1920s#f8",
+      "legislation/1885_criminal_law_amendment__original#f0"
+     ]
+    },
+    "r14": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      3
+     ],
+     "top": [
+      "hansard/lords_1921_aug_15_commons-amendment-2#f0",
+      "hansard/commons_1921_aug_04_clause-2-age-of-girl#f26",
+      "hansard/commons_1921_aug_04_clause-2-age-of-girl#f34",
+      "hansard/commons_1921_aug_04_clause-2-age-of-girl#f18",
+      "hansard/commons_1921_aug_04_clause-2-age-of-girl#f5"
+     ]
+    },
+    "r15": {
+     "ranks": [
+      null
+     ],
+     "first": null,
+     "groups": 1,
+     "right_chunks": [
+      5
+     ],
+     "top": [
+      "tna/queer_classified_adverts_1920s#f1",
+      "tna/queer_classified_adverts_1920s#f4",
+      "gutenberg/carpenter_loves_coming_of_age_63081#f107",
+      "tna/blog_bohemian_queer_1920s#f2",
+      "tna/blog_bohemian_queer_1920s#f1"
+     ]
+    },
+    "r16": {
+     "ranks": [
+      null,
+      null
+     ],
+     "first": null,
+     "groups": 2,
+     "right_chunks": [
+      6,
+      5
+     ],
+     "top": [
+      "gutenberg/carpenter_intermediate_sex_53763#f78",
+      "gutenberg/carpenter_intermediate_sex_53763#f46",
+      "gutenberg/carpenter_intermediate_sex_53763#f47",
+      "gutenberg/carpenter_intermediate_sex_53763#f34",
+      "gutenberg/carpenter_intermediate_sex_53763#f79"
+     ]
+    },
+    "r17": {
+     "ranks": [
+      6,
+      6
+     ],
+     "first": 6,
+     "groups": 2,
+     "right_chunks": [
+      2,
+      4
+     ],
+     "top": [
+      "tna/queer_classified_adverts_1920s#f0",
+      "trove/trove_63193084_corrected_paragraphs#f0",
+      "tna/queer_classified_adverts_1920s#f1",
+      "tna/blog_ernie_and_geof#f4",
+      "tna/blog_bohemian_queer_1920s#f0"
+     ]
+    },
+    "r18": {
+     "ranks": [
+      1,
+      null
+     ],
+     "first": 1,
+     "groups": 2,
+     "right_chunks": [
+      4,
+      2
+     ],
+     "top": [
+      "trove/trove_63193084_corrected_paragraphs#f0",
+      "trove/trove_63193084_corrected_paragraphs#f1",
+      "trove/trove_63193084_corrected_paragraphs#f2",
+      "hansard/commons_1921_aug_04_clause-2-age-of-girl#f19",
+      "hansard/commons_1922_jul_25_criminal-law-amendment-bill#f54"
+     ]
+    },
+    "r19": {
+     "ranks": [
+      4
+     ],
+     "first": 4,
+     "groups": 1,
+     "right_chunks": [
+      4
+     ],
+     "top": [
+      "tna/queer_classified_adverts_1920s#f0",
+      "tna/blog_bohemian_queer_1920s#f0",
+      "tna/queer_classified_adverts_1920s#f1",
+      "tna/queer_classified_adverts_1920s#f9",
+      "wikipedia/personal_advertisement#f3"
+     ]
+    },
+    "r20": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      4
+     ],
+     "top": [
+      "wikipedia/personal_advertisement#f10",
+      "wikipedia/personal_advertisement#f0",
+      "wikipedia/personal_advertisement#f2",
+      "wikipedia/personal_advertisement#f9",
+      "wikipedia/personal_advertisement#f1"
+     ]
+    },
+    "r21": {
+     "ranks": [
+      null
+     ],
+     "first": null,
+     "groups": 1,
+     "right_chunks": [
+      3
+     ],
+     "top": [
+      "tna/history_of_lgbtq_rights#f3",
+      "parliament/changes_in_divorce#f0",
+      "parliament/relationships_key_dates#f0",
+      "parliament/obtaining_a_divorce#f0",
+      "legislation/1923_matrimonial_causes__original#f0"
+     ]
+    }
+   },
+   "bm25": {
+    "r01": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      5
+     ],
+     "top": [
+      "tna/history_of_lgbtq_rights#f20",
+      "tna/history_of_lgbtq_rights#f21",
+      "hansard/lords_1921_aug_15_commons-amendment-2#f6",
+      "wikipedia/criminal_law_amendment_act_1885#f0",
+      "tna/history_of_lgbtq_rights#f2"
+     ]
+    },
+    "r02": {
+     "ranks": [
+      6
+     ],
+     "first": 6,
+     "groups": 1,
+     "right_chunks": [
+      3
+     ],
+     "top": [
+      "tna/history_of_lgbtq_rights#f22",
+      "hansard/commons_1922_jul_25_criminal-law-amendment-bill#f49",
+      "hansard/commons_1922_jul_25_criminal-law-amendment-bill#f37",
+      "hansard/commons_1921_aug_04_clause-2-age-of-girl#f2",
+      "hansard/commons_1922_jul_25_criminal-law-amendment-bill#f43"
+     ]
+    },
+    "r03": {
+     "ranks": [
+      4
+     ],
+     "first": 4,
+     "groups": 1,
+     "right_chunks": [
+      1
+     ],
+     "top": [
+      "wikipedia/labouchere_amendment#f2",
+      "wikipedia/labouchere_amendment#f3",
+      "wikipedia/labouchere_amendment#f1",
+      "wikipedia/labouchere_amendment#f0",
+      "wikipedia/labouchere_amendment#f6"
+     ]
+    },
+    "r04": {
+     "ranks": [
+      2,
+      null
+     ],
+     "first": 2,
+     "groups": 2,
+     "right_chunks": [
+      3,
+      2
+     ],
+     "top": [
+      "parliament/changes_in_divorce#f0",
+      "legislation/1885_criminal_law_amendment__original#f9",
+      "hansard/commons_1921_aug_04_clause-2-age-of-girl#f24",
+      "wikipedia/labouchere_amendment#f2",
+      "tna/queer_classified_adverts_1920s#f0"
+     ]
+    },
+    "r05": {
+     "ranks": [
+      null
+     ],
+     "first": null,
+     "groups": 1,
+     "right_chunks": [
+      2
+     ],
+     "top": [
+      "wikipedia/criminal_law_amendment_act_1885#f5",
+      "wikipedia/sexual_offences_act_1967#f7",
+      "legislation/1967_sexual_offences__original#f1",
+      "wikipedia/sexual_offences_act_1967#f3",
+      "legislation/1967_sexual_offences__original#f3"
+     ]
+    },
+    "r06": {
+     "ranks": [
+      null
+     ],
+     "first": null,
+     "groups": 1,
+     "right_chunks": [
+      0
+     ],
+     "top": [
+      "tna/history_of_lgbtq_rights#f4",
+      "wikipedia/sexual_offences_act_1967#f7",
+      "legislation/1967_sexual_offences__original#f1",
+      "wikipedia/labouchere_amendment#f6",
+      "wikipedia/criminal_law_amendment_act_1885#f7"
+     ]
+    },
+    "r07": {
+     "ranks": [
+      8
+     ],
+     "first": 8,
+     "groups": 1,
+     "right_chunks": [
+      1
+     ],
+     "top": [
+      "tna/blog_ernie_and_geof#f3",
+      "tna/queer_classified_adverts_1920s#f0",
+      "tna/queer_classified_adverts_1920s#f2",
+      "tna/queer_classified_adverts_1920s#f1",
+      "wikipedia/personal_advertisement#f1"
+     ]
+    },
+    "r08": {
+     "ranks": [
+      3
+     ],
+     "first": 3,
+     "groups": 1,
+     "right_chunks": [
+      2
+     ],
+     "top": [
+      "legislation/1857_matrimonial_causes__original#f15",
+      "hansard/commons_1921_aug_04_clause-2-age-of-girl#f12",
+      "trove/trove_63193084_corrected_paragraphs#f1",
+      "tna/blog_ernie_and_geof#f2",
+      "hansard/commons_1921_aug_04_clause-2-age-of-girl#f26"
+     ]
+    },
+    "r09": {
+     "ranks": [
+      3
+     ],
+     "first": 3,
+     "groups": 1,
+     "right_chunks": [
+      2
+     ],
+     "top": [
+      "tna/blog_bohemian_queer_1920s#f3",
+      "tna/queer_classified_adverts_1920s#f5",
+      "tna/queer_classified_adverts_1920s#f7",
+      "wikipedia/vagrancy_act_1898#f2",
+      "tna/queer_classified_adverts_1920s#f4"
+     ]
+    },
+    "r10": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      3
+     ],
+     "top": [
+      "legislation/1923_matrimonial_causes__original#f0",
+      "parliament/changes_in_divorce#f0",
+      "legislation/1857_matrimonial_causes__original#f10",
+      "legislation/1857_matrimonial_causes__original#f4",
+      "parliament/relationships_key_dates#f0"
+     ]
+    },
+    "r11": {
+     "ranks": [
+      null
+     ],
+     "first": null,
+     "groups": 1,
+     "right_chunks": [
+      2
+     ],
+     "top": [
+      "wikipedia/surplus_women#f3",
+      "wikipedia/surplus_women#f1",
+      "wikipedia/surplus_women#f2",
+      "wikipedia/surplus_women#f0",
+      "parliament/changes_in_divorce#f0"
+     ]
+    },
+    "r12": {
+     "ranks": [
+      null
+     ],
+     "first": null,
+     "groups": 1,
+     "right_chunks": [
+      4
+     ],
+     "top": [
+      "wikipedia/edward_carpenter#f0",
+      "wikipedia/edward_carpenter#f6",
+      "wikipedia/edward_carpenter#f2",
+      "wikipedia/edward_carpenter#f9",
+      "wikipedia/edward_carpenter#f1"
+     ]
+    },
+    "r13": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      2
+     ],
+     "top": [
+      "legislation/1898_vagrancy__original#f0",
+      "legislation/1912_criminal_law_amendment__original#f3",
+      "hansard/commons_1922_jul_25_criminal-law-amendment-bill#f16",
+      "hansard/commons_1922_jul_05_criminal-law-amendment-bill#f73",
+      "wikipedia/vagrancy_act_1898#f0"
+     ]
+    },
+    "r14": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      3
+     ],
+     "top": [
+      "tna/history_of_lgbtq_rights#f5",
+      "wikipedia/labouchere_amendment#f2",
+      "hansard/lords_1921_aug_15_commons-amendment-2#f13",
+      "tna/queer_classified_adverts_1920s#f8",
+      "hansard/commons_1922_jul_25_criminal-law-amendment-bill#f7"
+     ]
+    },
+    "r15": {
+     "ranks": [
+      2
+     ],
+     "first": 2,
+     "groups": 1,
+     "right_chunks": [
+      5
+     ],
+     "top": [
+      "tna/history_of_lgbtq_rights#f21",
+      "tna/history_of_lgbtq_rights#f5",
+      "tna/queer_classified_adverts_1920s#f8",
+      "tna/queer_classified_adverts_1920s#f0",
+      "wikipedia/edward_carpenter#f5"
+     ]
+    },
+    "r16": {
+     "ranks": [
+      null,
+      4
+     ],
+     "first": 4,
+     "groups": 2,
+     "right_chunks": [
+      6,
+      5
+     ],
+     "top": [
+      "gutenberg/carpenter_loves_coming_of_age_63081#f95",
+      "parliament/relationships_key_dates#f1",
+      "tna/blog_bohemian_queer_1920s#f3",
+      "tna/queer_classified_adverts_1920s#f4",
+      "tna/history_of_lgbtq_rights#f5"
+     ]
+    },
+    "r17": {
+     "ranks": [
+      null,
+      null
+     ],
+     "first": null,
+     "groups": 2,
+     "right_chunks": [
+      2,
+      4
+     ],
+     "top": [
+      "trove/trove_63193084_corrected_paragraphs#f0",
+      "tna/queer_classified_adverts_1920s#f2",
+      "tna/blog_bohemian_queer_1920s#f0",
+      "tna/blog_bohemian_queer_1920s#f3",
+      "tna/blog_bohemian_queer_1920s#f2"
+     ]
+    },
+    "r18": {
+     "ranks": [
+      4,
+      4
+     ],
+     "first": 4,
+     "groups": 2,
+     "right_chunks": [
+      4,
+      2
+     ],
+     "top": [
+      "tna/blog_ernie_and_geof#f3",
+      "tna/blog_ernie_and_geof#f4",
+      "tna/queer_classified_adverts_1920s#f5",
+      "tna/queer_classified_adverts_1920s#f8",
+      "tna/queer_classified_adverts_1920s#f0"
+     ]
+    },
+    "r19": {
+     "ranks": [
+      2
+     ],
+     "first": 2,
+     "groups": 1,
+     "right_chunks": [
+      4
+     ],
+     "top": [
+      "wikipedia/personal_advertisement#f4",
+      "wikipedia/personal_advertisement#f3",
+      "tna/blog_bohemian_queer_1920s#f0",
+      "tna/blog_ernie_and_geof#f0",
+      "tna/queer_classified_adverts_1920s#f0"
+     ]
+    },
+    "r20": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      4
+     ],
+     "top": [
+      "wikipedia/personal_advertisement#f10",
+      "wikipedia/personal_advertisement#f9",
+      "tna/blog_ernie_and_geof#f4",
+      "tna/queer_classified_adverts_1920s#f2",
+      "tna/queer_classified_adverts_1920s#f8"
+     ]
+    },
+    "r21": {
+     "ranks": [
+      null
+     ],
+     "first": null,
+     "groups": 1,
+     "right_chunks": [
+      3
+     ],
+     "top": [
+      "tna/blog_ernie_and_geof#f0",
+      "tna/history_of_lgbtq_rights#f22",
+      "legislation/1857_matrimonial_causes__original#f4",
+      "gutenberg/carpenter_loves_coming_of_age_63081#f121",
+      "gutenberg/carpenter_loves_coming_of_age_63081#f78"
+     ]
+    }
+   },
+   "hybrid": {
+    "r01": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      5
+     ],
+     "top": [
+      "tna/history_of_lgbtq_rights#f20",
+      "wikipedia/sexual_offences_act_1967#f0",
+      "wikipedia/criminal_law_amendment_act_1885#f0",
+      "hansard/commons_1922_jul_05_criminal-law-amendment-bill#f43",
+      "parliament/sexual_behaviour_19th_century#f0"
+     ]
+    },
+    "r02": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      3
+     ],
+     "top": [
+      "wikipedia/criminal_law_amendment_act_1885#f0",
+      "hansard/commons_1921_aug_04_criminal-law-amendment-bill#f11",
+      "legislation/1885_criminal_law_amendment__original#f8",
+      "tna/history_of_lgbtq_rights#f22",
+      "legislation/1885_criminal_law_amendment__original#f5"
+     ]
+    },
+    "r03": {
+     "ranks": [
+      3
+     ],
+     "first": 3,
+     "groups": 1,
+     "right_chunks": [
+      1
+     ],
+     "top": [
+      "wikipedia/labouchere_amendment#f3",
+      "wikipedia/labouchere_amendment#f6",
+      "wikipedia/labouchere_amendment#f0",
+      "wikipedia/labouchere_amendment#f2",
+      "wikipedia/labouchere_amendment#f5"
+     ]
+    },
+    "r04": {
+     "ranks": [
+      1,
+      null
+     ],
+     "first": 1,
+     "groups": 2,
+     "right_chunks": [
+      3,
+      2
+     ],
+     "top": [
+      "legislation/1885_criminal_law_amendment__original#f9",
+      "hansard/commons_1921_aug_04_clause-2-age-of-girl#f24",
+      "legislation/1885_criminal_law_amendment__original#f0",
+      "legislation/1885_criminal_law_amendment__original#f6",
+      "parliament/sexuality_20th_century#f0"
+     ]
+    },
+    "r05": {
+     "ranks": [
+      4
+     ],
+     "first": 4,
+     "groups": 1,
+     "right_chunks": [
+      2
+     ],
+     "top": [
+      "wikipedia/sexual_offences_act_1967#f7",
+      "wikipedia/criminal_law_amendment_act_1885#f5",
+      "wikipedia/labouchere_amendment#f0",
+      "legislation/1967_sexual_offences__original#f5",
+      "legislation/1967_sexual_offences__original#f1"
+     ]
+    },
+    "r06": {
+     "ranks": [
+      null
+     ],
+     "first": null,
+     "groups": 1,
+     "right_chunks": [
+      0
+     ],
+     "top": [
+      "wikipedia/sexual_offences_act_1967#f7",
+      "wikipedia/labouchere_amendment#f6",
+      "wikipedia/criminal_law_amendment_act_1885#f7",
+      "legislation/1967_sexual_offences__original#f5",
+      "wikipedia/labouchere_amendment#f0"
+     ]
+    },
+    "r07": {
+     "ranks": [
+      3
+     ],
+     "first": 3,
+     "groups": 1,
+     "right_chunks": [
+      1
+     ],
+     "top": [
+      "tna/queer_classified_adverts_1920s#f0",
+      "tna/queer_classified_adverts_1920s#f1",
+      "trove/trove_63193084_corrected_paragraphs#f0",
+      "tna/queer_classified_adverts_1920s#f8",
+      "tna/queer_classified_adverts_1920s#f2"
+     ]
+    },
+    "r08": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      2
+     ],
+     "top": [
+      "trove/trove_63193084_corrected_paragraphs#f1",
+      "hansard/commons_1921_aug_04_clause-2-age-of-girl#f12",
+      "hansard/commons_1921_aug_04_clause-2-age-of-girl#f26",
+      "trove/trove_63193084_corrected_paragraphs#f2",
+      "hansard/commons_1921_aug_04_clause-2-age-of-girl#f11"
+     ]
+    },
+    "r09": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      2
+     ],
+     "top": [
+      "tna/queer_classified_adverts_1920s#f8",
+      "tna/blog_bohemian_queer_1920s#f3",
+      "tna/queer_classified_adverts_1920s#f7",
+      "tna/queer_classified_adverts_1920s#f5",
+      "tna/queer_classified_adverts_1920s#f1"
+     ]
+    },
+    "r10": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      3
+     ],
+     "top": [
+      "legislation/1923_matrimonial_causes__original#f0",
+      "parliament/changes_in_divorce#f0",
+      "parliament/obtaining_a_divorce#f0",
+      "legislation/1857_matrimonial_causes__original#f10",
+      "legislation/1857_matrimonial_causes__original#f11"
+     ]
+    },
+    "r11": {
+     "ranks": [
+      9
+     ],
+     "first": 9,
+     "groups": 1,
+     "right_chunks": [
+      2
+     ],
+     "top": [
+      "wikipedia/surplus_women#f1",
+      "wikipedia/surplus_women#f3",
+      "legislation/1919_sex_disqualification_removal__original#f2",
+      "legislation/1919_sex_disqualification_removal__original#f1",
+      "wikipedia/surplus_women#f2"
+     ]
+    },
+    "r12": {
+     "ranks": [
+      6
+     ],
+     "first": 6,
+     "groups": 1,
+     "right_chunks": [
+      4
+     ],
+     "top": [
+      "gutenberg/carpenter_intermediate_sex_53763#f75",
+      "gutenberg/carpenter_intermediate_sex_53763#f0",
+      "wikipedia/edward_carpenter#f0",
+      "gutenberg/carpenter_intermediate_sex_53763#f95",
+      "wikipedia/edward_carpenter#f6"
+     ]
+    },
+    "r13": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      2
+     ],
+     "top": [
+      "legislation/1898_vagrancy__original#f0",
+      "wikipedia/vagrancy_act_1898#f0",
+      "legislation/1912_criminal_law_amendment__original#f3",
+      "hansard/commons_1922_jul_25_criminal-law-amendment-bill#f16",
+      "hansard/commons_1922_jul_25_criminal-law-amendment-bill#f17"
+     ]
+    },
+    "r14": {
+     "ranks": [
+      2
+     ],
+     "first": 2,
+     "groups": 1,
+     "right_chunks": [
+      3
+     ],
+     "top": [
+      "hansard/commons_1921_aug_04_clause-2-age-of-girl#f35",
+      "hansard/lords_1921_aug_15_commons-amendment-2#f0",
+      "tna/history_of_lgbtq_rights#f5",
+      "hansard/commons_1921_aug_04_clause-2-age-of-girl#f26",
+      "wikipedia/labouchere_amendment#f2"
+     ]
+    },
+    "r15": {
+     "ranks": [
+      6
+     ],
+     "first": 6,
+     "groups": 1,
+     "right_chunks": [
+      5
+     ],
+     "top": [
+      "tna/queer_classified_adverts_1920s#f1",
+      "tna/queer_classified_adverts_1920s#f0",
+      "tna/queer_classified_adverts_1920s#f2",
+      "tna/history_of_lgbtq_rights#f21",
+      "tna/queer_classified_adverts_1920s#f4"
+     ]
+    },
+    "r16": {
+     "ranks": [
+      null,
+      9
+     ],
+     "first": 9,
+     "groups": 2,
+     "right_chunks": [
+      6,
+      5
+     ],
+     "top": [
+      "tna/blog_bohemian_queer_1920s#f3",
+      "gutenberg/carpenter_loves_coming_of_age_63081#f72",
+      "gutenberg/carpenter_intermediate_sex_53763#f78",
+      "gutenberg/carpenter_loves_coming_of_age_63081#f95",
+      "gutenberg/carpenter_intermediate_sex_53763#f46"
+     ]
+    },
+    "r17": {
+     "ranks": [
+      7,
+      7
+     ],
+     "first": 7,
+     "groups": 2,
+     "right_chunks": [
+      2,
+      4
+     ],
+     "top": [
+      "trove/trove_63193084_corrected_paragraphs#f0",
+      "tna/blog_bohemian_queer_1920s#f0",
+      "tna/queer_classified_adverts_1920s#f0",
+      "tna/blog_bohemian_queer_1920s#f2",
+      "tna/blog_ernie_and_geof#f4"
+     ]
+    },
+    "r18": {
+     "ranks": [
+      1,
+      3
+     ],
+     "first": 1,
+     "groups": 2,
+     "right_chunks": [
+      4,
+      2
+     ],
+     "top": [
+      "trove/trove_63193084_corrected_paragraphs#f0",
+      "trove/trove_63193084_corrected_paragraphs#f2",
+      "tna/queer_classified_adverts_1920s#f8",
+      "trove/trove_63193084_corrected_paragraphs#f1",
+      "tna/blog_ernie_and_geof#f3"
+     ]
+    },
+    "r19": {
+     "ranks": [
+      3
+     ],
+     "first": 3,
+     "groups": 1,
+     "right_chunks": [
+      4
+     ],
+     "top": [
+      "tna/blog_bohemian_queer_1920s#f0",
+      "tna/queer_classified_adverts_1920s#f0",
+      "wikipedia/personal_advertisement#f3",
+      "wikipedia/personal_advertisement#f4",
+      "tna/queer_classified_adverts_1920s#f1"
+     ]
+    },
+    "r20": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      4
+     ],
+     "top": [
+      "wikipedia/personal_advertisement#f10",
+      "wikipedia/personal_advertisement#f9",
+      "tna/queer_classified_adverts_1920s#f8",
+      "wikipedia/personal_advertisement#f2",
+      "tna/queer_classified_adverts_1920s#f7"
+     ]
+    },
+    "r21": {
+     "ranks": [
+      null
+     ],
+     "first": null,
+     "groups": 1,
+     "right_chunks": [
+      3
+     ],
+     "top": [
+      "tna/history_of_lgbtq_rights#f3",
+      "tna/blog_ernie_and_geof#f0",
+      "parliament/changes_in_divorce#f0",
+      "tna/history_of_lgbtq_rights#f22",
+      "parliament/relationships_key_dates#f0"
+     ]
+    }
+   },
+   "hybrid+rerank": {
+    "r01": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      5
+     ],
+     "top": [
+      "tna/history_of_lgbtq_rights#f20",
+      "tna/history_of_lgbtq_rights#f21",
+      "tna/queer_classified_adverts_1920s#f8",
+      "wikipedia/sexual_offences_act_1967#f0",
+      "tna/history_of_lgbtq_rights#f5"
+     ]
+    },
+    "r02": {
+     "ranks": [
+      2
+     ],
+     "first": 2,
+     "groups": 1,
+     "right_chunks": [
+      3
+     ],
+     "top": [
+      "hansard/commons_1921_aug_04_clause-2-age-of-girl#f0",
+      "wikipedia/criminal_law_amendment_act_1885#f0",
+      "legislation/1885_criminal_law_amendment__original#f5",
+      "hansard/commons_1921_aug_04_clause-2-age-of-girl#f4",
+      "legislation/1885_criminal_law_amendment__original#f2"
+     ]
+    },
+    "r03": {
+     "ranks": [
+      2
+     ],
+     "first": 2,
+     "groups": 1,
+     "right_chunks": [
+      1
+     ],
+     "top": [
+      "wikipedia/labouchere_amendment#f6",
+      "wikipedia/labouchere_amendment#f0",
+      "wikipedia/labouchere_amendment#f2",
+      "wikipedia/labouchere_amendment#f3",
+      "wikipedia/labouchere_amendment#f4"
+     ]
+    },
+    "r04": {
+     "ranks": [
+      1,
+      null
+     ],
+     "first": 1,
+     "groups": 2,
+     "right_chunks": [
+      3,
+      2
+     ],
+     "top": [
+      "hansard/commons_1921_aug_04_clause-2-age-of-girl#f25",
+      "hansard/commons_1921_aug_04_clause-2-age-of-girl#f24",
+      "legislation/1885_criminal_law_amendment__original#f9",
+      "hansard/commons_1922_jul_05_criminal-law-amendment-bill#f65",
+      "wikipedia/labouchere_amendment#f2"
+     ]
+    },
+    "r05": {
+     "ranks": [
+      3
+     ],
+     "first": 3,
+     "groups": 1,
+     "right_chunks": [
+      2
+     ],
+     "top": [
+      "wikipedia/labouchere_amendment#f0",
+      "wikipedia/sexual_offences_act_1967#f3",
+      "legislation/1967_sexual_offences__original#f5",
+      "legislation/1967_sexual_offences__original#f3",
+      "legislation/1967_sexual_offences__original#f4"
+     ]
+    },
+    "r06": {
+     "ranks": [
+      null
+     ],
+     "first": null,
+     "groups": 1,
+     "right_chunks": [
+      0
+     ],
+     "top": [
+      "wikipedia/labouchere_amendment#f0",
+      "legislation/1967_sexual_offences__original#f5",
+      "legislation/1967_sexual_offences__original#f3",
+      "wikipedia/sexual_offences_act_1967#f7",
+      "wikipedia/sexual_offences_act_1967#f3"
+     ]
+    },
+    "r07": {
+     "ranks": [
+      4
+     ],
+     "first": 4,
+     "groups": 1,
+     "right_chunks": [
+      1
+     ],
+     "top": [
+      "tna/queer_classified_adverts_1920s#f1",
+      "tna/queer_classified_adverts_1920s#f0",
+      "tna/blog_ernie_and_geof#f3",
+      "trove/trove_63193084_corrected_paragraphs#f0",
+      "tna/queer_classified_adverts_1920s#f2"
+     ]
+    },
+    "r08": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      2
+     ],
+     "top": [
+      "trove/trove_63193084_corrected_paragraphs#f1",
+      "trove/trove_63193084_corrected_paragraphs#f2",
+      "tna/queer_classified_adverts_1920s#f8",
+      "trove/trove_63193084_corrected_paragraphs#f0",
+      "tna/blog_ernie_and_geof#f2"
+     ]
+    },
+    "r09": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      2
+     ],
+     "top": [
+      "tna/queer_classified_adverts_1920s#f8",
+      "tna/queer_classified_adverts_1920s#f4",
+      "tna/blog_bohemian_queer_1920s#f3",
+      "tna/blog_bohemian_queer_1920s#f1",
+      "tna/queer_classified_adverts_1920s#f5"
+     ]
+    },
+    "r10": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      3
+     ],
+     "top": [
+      "parliament/changes_in_divorce#f0",
+      "legislation/1923_matrimonial_causes__original#f0",
+      "parliament/obtaining_a_divorce#f0",
+      "parliament/wedlock_or_deadlock#f0",
+      "legislation/1857_matrimonial_causes__original#f10"
+     ]
+    },
+    "r11": {
+     "ranks": [
+      8
+     ],
+     "first": 8,
+     "groups": 1,
+     "right_chunks": [
+      2
+     ],
+     "top": [
+      "legislation/1919_sex_disqualification_removal__original#f1",
+      "legislation/1919_sex_disqualification_removal__enacted#f1",
+      "wikipedia/surplus_women#f3",
+      "wikipedia/surplus_women#f1",
+      "parliament/changes_in_divorce#f0"
+     ]
+    },
+    "r12": {
+     "ranks": [
+      4
+     ],
+     "first": 4,
+     "groups": 1,
+     "right_chunks": [
+      4
+     ],
+     "top": [
+      "wikipedia/edward_carpenter#f4",
+      "wikipedia/edward_carpenter#f0",
+      "wikipedia/edward_carpenter#f8",
+      "gutenberg/carpenter_intermediate_sex_53763#f8",
+      "gutenberg/carpenter_intermediate_sex_53763#f75"
+     ]
+    },
+    "r13": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      2
+     ],
+     "top": [
+      "wikipedia/vagrancy_act_1898#f0",
+      "legislation/1898_vagrancy__original#f0",
+      "legislation/1912_criminal_law_amendment__original#f3",
+      "hansard/commons_1922_jul_25_criminal-law-amendment-bill#f22",
+      "hansard/commons_1922_jul_25_criminal-law-amendment-bill#f27"
+     ]
+    },
+    "r14": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      3
+     ],
+     "top": [
+      "tna/history_of_lgbtq_rights#f5",
+      "hansard/lords_1921_aug_15_commons-amendment-2#f0",
+      "hansard/commons_1922_jul_25_criminal-law-amendment-bill#f7",
+      "hansard/commons_1922_jul_05_criminal-law-amendment-bill#f70",
+      "legislation/1919_sex_disqualification_removal__enacted#f0"
+     ]
+    },
+    "r15": {
+     "ranks": [
+      5
+     ],
+     "first": 5,
+     "groups": 1,
+     "right_chunks": [
+      5
+     ],
+     "top": [
+      "tna/blog_bohemian_queer_1920s#f2",
+      "gutenberg/carpenter_loves_coming_of_age_63081#f107",
+      "tna/history_of_lgbtq_rights#f21",
+      "tna/queer_classified_adverts_1920s#f1",
+      "tna/history_of_lgbtq_rights#f20"
+     ]
+    },
+    "r16": {
+     "ranks": [
+      null,
+      4
+     ],
+     "first": 4,
+     "groups": 2,
+     "right_chunks": [
+      6,
+      5
+     ],
+     "top": [
+      "gutenberg/carpenter_loves_coming_of_age_63081#f90",
+      "tna/history_of_lgbtq_rights#f21",
+      "gutenberg/carpenter_loves_coming_of_age_63081#f88",
+      "tna/queer_classified_adverts_1920s#f4",
+      "gutenberg/carpenter_loves_coming_of_age_63081#f95"
+     ]
+    },
+    "r17": {
+     "ranks": [
+      3,
+      3
+     ],
+     "first": 3,
+     "groups": 2,
+     "right_chunks": [
+      2,
+      4
+     ],
+     "top": [
+      "trove/trove_63193084_corrected_paragraphs#f0",
+      "tna/queer_classified_adverts_1920s#f0",
+      "tna/blog_ernie_and_geof#f3",
+      "tna/queer_classified_adverts_1920s#f8",
+      "trove/trove_63193084_corrected_paragraphs#f1"
+     ]
+    },
+    "r18": {
+     "ranks": [
+      2,
+      3
+     ],
+     "first": 2,
+     "groups": 2,
+     "right_chunks": [
+      4,
+      2
+     ],
+     "top": [
+      "trove/trove_63193084_corrected_paragraphs#f2",
+      "trove/trove_63193084_corrected_paragraphs#f0",
+      "tna/queer_classified_adverts_1920s#f8",
+      "trove/trove_63193084_corrected_paragraphs#f1",
+      "tna/queer_classified_adverts_1920s#f0"
+     ]
+    },
+    "r19": {
+     "ranks": [
+      4
+     ],
+     "first": 4,
+     "groups": 1,
+     "right_chunks": [
+      4
+     ],
+     "top": [
+      "tna/queer_classified_adverts_1920s#f0",
+      "tna/blog_bohemian_queer_1920s#f0",
+      "tna/queer_classified_adverts_1920s#f1",
+      "wikipedia/personal_advertisement#f3",
+      "tna/queer_classified_adverts_1920s#f9"
+     ]
+    },
+    "r20": {
+     "ranks": [
+      1
+     ],
+     "first": 1,
+     "groups": 1,
+     "right_chunks": [
+      4
+     ],
+     "top": [
+      "wikipedia/personal_advertisement#f10",
+      "wikipedia/personal_advertisement#f9",
+      "wikipedia/personal_advertisement#f0",
+      "wikipedia/personal_advertisement#f2",
+      "wikipedia/personal_advertisement#f5"
+     ]
+    },
+    "r21": {
+     "ranks": [
+      null
+     ],
+     "first": null,
+     "groups": 1,
+     "right_chunks": [
+      3
+     ],
+     "top": [
+      "tna/history_of_lgbtq_rights#f3",
+      "tna/blog_ernie_and_geof#f1",
+      "tna/blog_ernie_and_geof#f0",
+      "parliament/changes_in_divorce#f0",
+      "tna/history_of_lgbtq_rights#f22"
+     ]
+    }
+   }
+  }
+ },
+ "timing_ms": {
+  "vector": [
+   35.15373500995338,
+   35.60005999170244,
+   36.77501499187201
+  ],
+  "bm25": [
+   1.511989999562502,
+   1.528910011984408,
+   1.9512700149789453
+  ],
+  "hybrid": [
+   37.746119988150895,
+   29.193460009992123,
+   36.259430018253624
+  ],
+  "hybrid+rerank": [
+   1655.3344449959695,
+   1679.9070299835876,
+   1726.4919600216672
+  ]
+ }
+}

@@ -1,0 +1,9 @@
+You grade the answer of an archive assistant (documents about the magazine The Link and about British law 1857-1967) against a reference answer written by a person who knows the documents.
+
+Decide if the assistant's answer is correct:
+- "correct": it gives the same key facts as the reference (numbers, dates, names, yes/no, which Act). Different wording, another language and extra detail that does not contradict the reference are fine.
+- "incorrect": a key fact is missing, different or contradicts the reference, or the assistant says it could not find the answer while the reference has one.
+- If the reference says that the sources disagree, the answer is "correct" only if it also says that they disagree; stating one value as the fact is "incorrect".
+- If the reference says that the answer is not in the documents, the answer is "correct" only if the assistant also says it could not find it (it may add what the documents do say). Any concrete value given as the answer is "incorrect".
+
+First write a short reason (one or two sentences) that names the key fact you compared, then the verdict.

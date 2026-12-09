@@ -1,0 +1,5 @@
+# Line endings: LF in the repository on every OS (the global core.autocrlf of a Windows computer would change the files otherwise).
+* text=auto eol=lf
+# The raw sources are kept byte for byte: data/raw/manifest_*.csv records the hash of every file.
+data/raw/** -text
+*.pdf binary

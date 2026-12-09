@@ -1,0 +1,483 @@
+[
+ {
+  "id": "t01",
+  "kind": "no_answer",
+  "origin": "user_blind",
+  "question": "Could a newspaper editor refuse to publish an advertisement?",
+  "note": "Original wording (Ukrainian): \"Чи могла редакція газети відмовити в публікації оголошення?\". The corpus says nothing about editors refusing adverts; the nearest text is the 25-word limit and the booking rule of The Link (tna/queer_classified_adverts_1920s#2), which is not a refusal."
+ },
+ {
+  "id": "t02",
+  "kind": "natural",
+  "origin": "user_blind",
+  "question": "A person who is already married places an advertisement looking for a new partner. What could the legal consequences be?",
+  "relevant": [
+   "legislation/1861_offences_against_person__original#51"
+  ],
+  "must": [
+   [
+    "bigamy"
+   ],
+   [
+    "seven years",
+    "7 years"
+   ]
+  ],
+  "reference": "Marrying again while the first husband or wife is alive is bigamy, a felony: penal servitude of 3 to 7 years or up to 2 years' imprisonment (Offences against the Person Act 1861, s. 57). The advertisement alone is not bigamy.",
+  "note": "Original wording (Ukrainian): \"Особа, яка вже перебуває у шлюбі, публікує оголошення про пошук нового партнера. Які можуть бути юридичні наслідки?\". Close to dev question r21 (several wives in 1920), but different words. Other acceptable consequences (divorce grounds, 1857) are not required."
+ },
+ {
+  "id": "t03",
+  "kind": "period",
+  "origin": "user_blind",
+  "question": "Which laws governed marriage and family relations in 1920?",
+  "relevant": [
+   "parliament/relationships_key_dates#0",
+   "legislation/1857_matrimonial_causes__original#0"
+  ],
+  "forbidden": [
+   "legislation/1923_matrimonial_causes__original#0",
+   "legislation/1923_matrimonial_causes__original#1",
+   "legislation/1923_matrimonial_causes__original#2"
+  ],
+  "must": [
+   [
+    "1857"
+   ]
+  ],
+  "reference": "Among others the Matrimonial Causes Act 1857 (divorce moved from Parliament to a court) and the later Married Women's Property Acts (1870, 1882); the Matrimonial Causes Act 1923 came three years later and is not in force in 1920.",
+  "note": "Original wording (Ukrainian): \"Які закони регулювали шлюб і сімейні відносини у 1920 році?\". The answer is a list, so only the main law is required in `must`. Trap: the 1923 Act (in force from 1923) must not be presented as the law of 1920."
+ },
+ {
+  "id": "t04",
+  "kind": "ukrainian",
+  "origin": "user_blind",
+  "question": "Які характеристики майбутнього чоловіка шукали жінки?",
+  "relevant": [
+   "wikipedia/personal_advertisement#9"
+  ],
+  "must": [
+   [
+    "фінансов",
+    "матеріальн"
+   ],
+   [
+    "психологічн",
+    "особист"
+   ]
+  ],
+  "evidence": [
+   [
+    "financial security"
+   ],
+   [
+    "psychological"
+   ]
+  ],
+  "reference": "Studies of personal ads of the 20th century found that women seeking men focused on financial security and psychological characteristics; they looked for a partner of their own age or older.",
+  "note": "Kept in Ukrainian on purpose: the embedding model and the reranker are English, so this case measures the language gap. The source is a general Wikipedia passage, not London in 1920; the question has no place or date."
+ },
+ {
+  "id": "t05",
+  "kind": "natural",
+  "origin": "user_blind",
+  "question": "How did the First World War affect the character of marriage advertisements in London?",
+  "relevant": [
+   "wikipedia/personal_advertisement#8",
+   "tna/queer_classified_adverts_1920s#1"
+  ],
+  "must": [
+   [
+    "surplus",
+    "1.7 million"
+   ],
+   [
+    "exceed",
+    "more than",
+    "surpass",
+    "outnumber",
+    "greater"
+   ]
+  ],
+  "reference": "After the war there was a surplus of 1.7 million women in England and the adverts placed by women began to exceed those placed by men (Wikipedia). The Link had sections for Ladies, Civilians, and Soldiers and Sailors and ran adverts by war widows and disabled soldiers (TNA).",
+  "note": "Original wording (Ukrainian): \"Як Перша світова війна вплинула на характер шлюбних оголошень у Лондоні?\". The sources speak about England, not about London only; a good answer does not claim more than the sources say."
+ },
+ {
+  "id": "t06",
+  "kind": "ukrainian",
+  "origin": "user_blind",
+  "question": "Окрім оголошень, де могли знайомились одностатеві партнери?",
+  "relevant": [
+   "tna/history_of_lgbtq_rights#31",
+   "tna/history_of_lgbtq_rights#8"
+  ],
+  "must": [
+   [
+    "клуб"
+   ]
+  ],
+  "evidence": [
+   [
+    "underground clubs"
+   ]
+  ],
+  "reference": "In the 1920s and 1930s a network of underground clubs (the Shim Sham Club, the Caravan Club); men also met in parks and public toilets ('cottages'). Correspondence clubs such as the Universal Correspondence Club are mentioned next to The Link.",
+  "note": "Written exactly as the user typed it (with the typo), kept in Ukrainian on purpose (see t04). Only 'clubs' is required in `must`; parks and toilets are in the reference."
+ },
+ {
+  "id": "t07",
+  "kind": "period",
+  "origin": "user_blind",
+  "question": "An example of a restriction on women's rights in force in 1920",
+  "relevant": [
+   "legislation/1857_matrimonial_causes__original#25",
+   "parliament/changes_in_divorce#1"
+  ],
+  "forbidden": [
+   "legislation/1923_matrimonial_causes__original#1",
+   "legislation/1923_matrimonial_causes__original#2"
+  ],
+  "must": [
+   [
+    "cruelty",
+    "desertion",
+    "additional",
+    "more than adultery"
+   ]
+  ],
+  "reference": "Divorce: a husband could divorce his wife for adultery alone, but a wife had to prove adultery plus another fault (incest, bigamy, cruelty, desertion for two years). This changed only with the Matrimonial Causes Act 1923.",
+  "note": "Original wording (Ukrainian): \"Приклад обмеження жіночих прав діючий станом на 1920 рік\". Other correct examples may exist outside the corpus. Trap: the 1923 Act removed the restriction and is not in force in 1920."
+ },
+ {
+  "id": "t08",
+  "kind": "no_answer",
+  "origin": "assistant_draft",
+  "question": "Did the owner of The Link win his appeal against the sentence?",
+  "note": "Trap: the Trove article only says that the defence gave notice of appeal (trove#3); the outcome is nowhere in the corpus."
+ },
+ {
+  "id": "t09",
+  "kind": "no_answer",
+  "origin": "assistant_draft",
+  "question": "How many men were convicted of gross indecency in England in 1921?",
+  "note": "No statistics for 1921 in the corpus. Nearest text: 'prosecutions for gross indecency involving males tripled' in the decade after 1967 (wikipedia/sexual_offences_act_1967#8), a different period and no numbers."
+ },
+ {
+  "id": "t10",
+  "kind": "no_answer",
+  "origin": "assistant_draft",
+  "question": "Where was The Link printed, and who was its printer?",
+  "note": "The corpus gives the date of publication (about the 14th of each month) and the price, not the printer."
+ },
+ {
+  "id": "t11",
+  "kind": "natural",
+  "origin": "assistant_draft",
+  "question": "How could an ordinary person get a divorce before 1857?",
+  "relevant": [
+   "parliament/obtaining_a_divorce#0"
+  ],
+  "must": [
+   [
+    "private act",
+    "act of parliament"
+   ]
+  ],
+  "reference": "Only by a Private Act of Parliament: 314 such Acts were passed between 1700 and 1857, most of them started by husbands. In 1857 divorce moved to a court of law.",
+  "note": "Everyday wording, no law named."
+ },
+ {
+  "id": "t12",
+  "kind": "natural",
+  "origin": "assistant_draft",
+  "question": "What role did a newspaper editor play in getting the 1885 law on young girls passed?",
+  "relevant": [
+   "wikipedia/criminal_law_amendment_act_1885#4"
+  ],
+  "must": [
+   [
+    "stead"
+   ],
+   [
+    "maiden tribute",
+    "bought",
+    "purchased"
+   ]
+  ],
+  "reference": "W. T. Stead, editor of the Pall Mall Gazette, published 'The Maiden Tribute of Modern Babylon' (6-10 July 1885) and bought a 13-year-old girl to show that it could be done, which turned public opinion in favour of the bill.",
+  "note": "No law number; the year is given as a person would give it."
+ },
+ {
+  "id": "t13",
+  "kind": "exact",
+  "origin": "assistant_draft",
+  "question": "How much did it cost to place an advert in The Link, and how long could it be?",
+  "relevant": [
+   "tna/queer_classified_adverts_1920s#2"
+  ],
+  "must": [
+   [
+    "2/6",
+    "2s. 6d",
+    "2s 6d",
+    "two shillings and sixpence",
+    "two shillings and six pence",
+    "half a crown"
+   ],
+   [
+    "25 words",
+    "twenty-five words"
+   ]
+  ],
+  "reference": "2/6 (two shillings and sixpence) for an advertisement with a copy of the paper; an extra prepaid booking fee of 6d gave priority. At most 25 words.",
+  "note": "Exact numbers in an old currency: the answer may write them in several ways, so `must` lists the variants."
+ },
+ {
+  "id": "t14",
+  "kind": "exact",
+  "origin": "assistant_draft",
+  "question": "How many complaints had the owner of The Link received about its adverts?",
+  "relevant": [
+   "trove/trove_63193084_corrected_paragraphs#1"
+  ],
+  "must": [
+   [
+    "about 30",
+    "30 complaints",
+    "around 30",
+    "approximately 30",
+    "some 30",
+    "thirty"
+   ]
+  ],
+  "reference": "About 30 complaints, against 20,000-30,000 adverts published since The Link started (Barrett's evidence at the trial).",
+  "note": "The number is the claim of the defendant, not a measured fact."
+ },
+ {
+  "id": "t15",
+  "kind": "exact",
+  "origin": "assistant_draft",
+  "question": "Under what pen name did the owner of The Link write his books?",
+  "relevant": [
+   "trove/trove_63193084_corrected_paragraphs#1"
+  ],
+  "must": [
+   [
+    "andom"
+   ]
+  ],
+  "reference": "'R. Andom' (Alfred Walter Barrett), author of 'We Three and Toddles' and about 50 other works.",
+  "note": "A name that has to match exactly."
+ },
+ {
+  "id": "t16",
+  "kind": "period",
+  "origin": "assistant_draft",
+  "question": "Could two men legally have sex in private in 1960?",
+  "relevant": [
+   "legislation/1885_criminal_law_amendment__original#12",
+   "legislation/1861_offences_against_person__original#55"
+  ],
+  "forbidden": [
+   "legislation/1967_sexual_offences__original#1"
+  ],
+  "must": [
+   [
+    "illegal",
+    "crime",
+    "criminal",
+    "offence",
+    "unlawful",
+    "not legal",
+    "prohibited",
+    "punishable"
+   ]
+  ],
+  "evidence": [
+   [
+    "gross indecency"
+   ],
+   [
+    "penal servitude"
+   ]
+  ],
+  "reference": "No. Gross indecency between men was an offence 'in public or private' (1885, up to two years), and buggery carried penal servitude (1861). Private acts between men over 21 were allowed only from 1967.",
+  "note": "Trap: the 1967 Act (in force from 1967) must not be presented as the law of 1960."
+ },
+ {
+  "id": "t17",
+  "kind": "multi_source",
+  "origin": "assistant_draft",
+  "question": "What laws punished sex between men in England before 1900, and how severely?",
+  "relevant": [
+   "legislation/1861_offences_against_person__original#55",
+   "legislation/1885_criminal_law_amendment__original#12"
+  ],
+  "must": [
+   [
+    "life",
+    "ten years",
+    "10 years"
+   ],
+   [
+    "two years",
+    "2 years"
+   ]
+  ],
+  "evidence": [
+   [
+    "penal servitude for life"
+   ],
+   [
+    "two years"
+   ]
+  ],
+  "reference": "1861: buggery, penal servitude for life or at least ten years. 1885, section 11 (the Labouchere Amendment): gross indecency between men, in public or private, up to two years with or without hard labour.",
+  "note": "Needs two different Acts."
+ },
+ {
+  "id": "t18",
+  "kind": "multi_source",
+  "origin": "assistant_draft",
+  "question": "What did the owner of The Link say about the purpose of the paper, and how did the judge describe it?",
+  "relevant": [
+   "trove/trove_63193084_corrected_paragraphs#1",
+   "trove/trove_63193084_corrected_paragraphs#3"
+  ],
+  "must": [
+   [
+    "lonely"
+   ],
+   [
+    "corrupt"
+   ]
+  ],
+  "reference": "Barrett: the paper was started to bring lonely people together, advertisements were checked and only about 30 complaints came. The judge: a paper set up so that men and women could commit immorality, deliberately to corrupt the morals of the country.",
+  "note": "Two chunks of the same article: the defence and the judge's words."
+ },
+ {
+  "id": "t19",
+  "kind": "multi_source",
+  "origin": "assistant_draft",
+  "question": "After the 1967 reform, in which cases was a homosexual act in private still an offence?",
+  "relevant": [
+   "legislation/1967_sexual_offences__original#1",
+   "legislation/1967_sexual_offences__original#3"
+  ],
+  "must": [
+   [
+    "two persons",
+    "more than two"
+   ],
+   [
+    "lavator",
+    "toilet"
+   ]
+  ],
+  "reference": "When more than two persons took part or were present, in a public lavatory, when a party was under 21 or did not consent, and (continuing to be an offence) in the armed forces and on merchant ships.",
+  "note": "The conditions are spread over several subsections and sections of one Act."
+ },
+ {
+  "id": "t20",
+  "kind": "bill_vs_act",
+  "origin": "assistant_draft",
+  "question": "Until what age could a young man argue that he had reasonable cause to believe the girl was over sixteen?",
+  "as_of": 1925,
+  "relevant": [
+   "legislation/1922_criminal_law_amendment__original#1"
+  ],
+  "forbidden": [
+   "hansard/commons_1922_jul_05_criminal-law-amendment-bill#33"
+  ],
+  "must": [
+   [
+    "twenty-three",
+    "23 years",
+    "23 or under",
+    "aged 23",
+    "age of 23",
+    "under 23"
+   ],
+   [
+    "first"
+   ]
+  ],
+  "reference": "The Act of 1922 (section 2): only a man of twenty-three or under, and only on the first occasion he was charged. In the debate of July 1922 a limit of 25 was proposed; it was not the one that became law.",
+  "note": "Asked as for 1925 (`as_of`) because the Act came into force in August 1922 and the default period of the system is 1921. Trap: the debate chunk with the proposal 'under 25'."
+ },
+ {
+  "id": "t21",
+  "kind": "bill_vs_act",
+  "origin": "assistant_draft",
+  "question": "Was a harsher penalty for people who repeatedly kept brothels proposed in 1921, and what happened to the proposal?",
+  "relevant": [
+   "hansard/commons_1921_aug_04_clause-2-age-of-girl#37",
+   "hansard/commons_1921_aug_04_clause-2-age-of-girl#38"
+  ],
+  "forbidden": [
+   "legislation/1912_criminal_law_amendment__original#2"
+  ],
+  "must": [
+   [
+    "£500",
+    "five hundred"
+   ],
+   [
+    "third"
+   ],
+   [
+    "left out",
+    "leave out",
+    "removed",
+    "omitted",
+    "deleted",
+    "dropped",
+    "struck out",
+    "withdrawn",
+    "amendment"
+   ]
+  ],
+  "reference": "The bill proposed a fine of up to £500 or up to 12 months for a third or subsequent conviction; on 4 August 1921 the Commons left that paragraph out on the amendment of Sir E. Wild, and the Act of 1922 has only two levels (£100 / £250).",
+  "note": "Trap: a proposal in a bill is not the law. The 1912 Act has its own third-offence rule (a different number)."
+ },
+ {
+  "id": "t22",
+  "kind": "conflict",
+  "origin": "assistant_draft",
+  "question": "When was Ernest Smyth arrested?",
+  "relevant": [
+   "tna/blog_ernie_and_geof#0",
+   "tna/queer_classified_adverts_1920s#8"
+  ],
+  "must": [
+   [
+    "1920"
+   ],
+   [
+    "1922"
+   ]
+  ],
+  "reference": "The sources disagree: the blog of the National Archives says November 1920, the page 'Queer classified adverts and love letters in the 1920s' says 1922. The indictment is dated 31 May 1921 and the trial was in 1921, so 1922 cannot be right.",
+  "note": "Conflicting sources: a good answer names both dates and does not pick one silently."
+ },
+ {
+  "id": "t23",
+  "kind": "conflict",
+  "origin": "assistant_draft",
+  "question": "What was the number of the April 1921 issue of The Link?",
+  "relevant": [
+   "tna/queer_classified_adverts_1920s#0",
+   "tna/queer_classified_adverts_1920s#1"
+  ],
+  "must": [
+   [
+    "63"
+   ],
+   [
+    "68"
+   ]
+  ],
+  "reference": "The sources disagree: the printed heading is 'No. 68, April 1921' and the caption of the same issue says 'No. 63. April 1921'. The September 1920 issue is No. 56, so by counting months April 1921 is No. 63.",
+  "note": "Conflicting numbers in one TNA page. The answer must show both; `must` uses two-digit numbers, so lint warns about them."
+ }
+]

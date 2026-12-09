@@ -1,0 +1,116 @@
+[
+ {
+  "id": "b01",
+  "case": "t23",
+  "question": "What was the number of the April 1921 issue of The Link?",
+  "found": true,
+  "answer": "The number of the April 1921 issue of The Link was No. 68.",
+  "cited": [
+   "tna/queer_classified_adverts_1920s#0"
+  ],
+  "as_of": 1921,
+  "correct": false,
+  "grounded": false,
+  "note": "проігнороване інше джерело"
+ },
+ {
+  "id": "b02",
+  "case": "t22",
+  "question": "When was Ernest Smyth arrested?",
+  "found": true,
+  "answer": "Ernest Smyth was arrested in November 1920. However, the sources also mention that he was arrested again in 1922, which is the part that is missing from the initial arrest date.",
+  "cited": [
+   "tna/blog_ernie_and_geof#0",
+   "tna/queer_classified_adverts_1920s#8"
+  ],
+  "as_of": 1921,
+  "correct": true,
+  "grounded": true,
+  "note": "вивидено розбіжність двох джерел в даних корпусу і наголошено на цьому у відповіді"
+ },
+ {
+  "id": "b03",
+  "case": "t17",
+  "question": "What laws punished sex between men in England before 1900, and how severely?",
+  "found": true,
+  "answer": "Before 1900, sex between men was criminalised under the Buggery Act 1533, which imposed the death penalty. This was later modified by the Offences Against the Person Act 1828, which retained capital punishment as a possible sentence, and the Labouchère Amendment of 1885, which made 'gross indecency' a crime, leading to prosecutions without needing to prove sodomy. The penalty for sodomy was life imprisonment after 1861, making successful prosecutions rare due to the harshness of the law.",
+  "cited": [
+   "wikipedia/sexual_offences_act_1967#1",
+   "tna/history_of_lgbtq_rights#27",
+   "wikipedia/labouchere_amendment#0"
+  ],
+  "as_of": 1900,
+  "correct": false,
+  "grounded": false,
+  "note": "роки законів виглядають правильно, але я не бачу в джерелах терміну покарання у 10 років"
+ },
+ {
+  "id": "b04",
+  "case": "t12",
+  "question": "What role did a newspaper editor play in getting the 1885 law on young girls passed?",
+  "found": true,
+  "answer": "W.T. Stead, the editor of the Pall Mall Gazette, played a crucial role in getting the 1885 law passed by exposing the exploitation of young girls through his investigative articles titled \"The Maiden Tribute of Modern Babylon.\" He even went so far as to purchase a 13-year-old girl, Eliza Armstrong, to demonstrate the ease of such exploitation, which generated public outrage and prompted Parliament to resume debate on the Criminal Law Amendment Bill on 9 July 1885.",
+  "cited": [
+   "wikipedia/criminal_law_amendment_act_1885#4"
+  ],
+  "as_of": 1885,
+  "correct": true,
+  "grounded": true,
+  "note": "описані факти бачу у wikipedia/criminal_law_amendment_act_1885#4"
+ },
+ {
+  "id": "b05",
+  "case": "t21",
+  "question": "Was a harsher penalty for people who repeatedly kept brothels proposed in 1921, and what happened to the proposal?",
+  "found": true,
+  "answer": "Yes, a harsher penalty for repeat offenders who kept brothels was proposed in 1921. The proposal included increasing the penalties from £20 for a first offence to £100, and for a second offence from £40 to £250, but the amendment regarding a third or subsequent conviction was ultimately removed from the Bill during the debate.",
+  "cited": [
+   "hansard/commons_1921_aug_04_clause-2-age-of-girl#38"
+  ],
+  "as_of": 1921,
+  "correct": true,
+  "grounded": true,
+  "note": "усі твердження є у чанку hansard/commons_1921_aug_04_clause-2-age-of-girl#38"
+ },
+ {
+  "id": "b06",
+  "case": "t06",
+  "question": "Окрім оголошень, де могли знайомились одностатеві партнери?",
+  "found": true,
+  "answer": "Одностатеві партнери могли знайомитися у \"спонтанних і порівняно необмежених асоціаціях\", що слугують надійним орієнтиром для майбутнього, хоча й не підлягали зовнішнім законам і інституціям. Проте, автор зазначає, що у майбутньому для таких відносин можуть з'явитися більш-менш фіксовані стандарти і ідеали, подібно до нормальних відносин між статями.",
+  "cited": [
+   "gutenberg/carpenter_intermediate_sex_53763#98"
+  ],
+  "as_of": 1921,
+  "correct": false,
+  "grounded": false,
+  "note": "відповідь присутня у tna/history_of_lgbtq_rights"
+ },
+ {
+  "id": "b07",
+  "case": "t04",
+  "question": "Які характеристики майбутнього чоловіка шукали жінки?",
+  "found": false,
+  "answer": "Документи не містять інформації про характеристики майбутнього чоловіка, які шукали жінки.",
+  "cited": [],
+  "as_of": 1921,
+  "correct": false,
+  "grounded": null,
+  "note": "відсутнє джерело wikipedia/personal_advertisement#9 яке містило в собі інфо про характеристики майбутнього чоловіка"
+ },
+ {
+  "id": "b08",
+  "case": "t13",
+  "question": "How much did it cost to place an advert in The Link, and how long could it be?",
+  "found": true,
+  "answer": "To place an advert in The Link, it cost 6d extra as a prepaid booking fee, and adverts must not exceed 25 words in length. The Link was published about the 14th of each month, and all booked advertisements received up to and including the first day of each month were certain to appear in the following issue.",
+  "cited": [
+   "tna/queer_classified_adverts_1920s#2",
+   "tna/queer_classified_adverts_1920s#0"
+  ],
+  "as_of": 1921,
+  "correct": false,
+  "grounded": false,
+  "note": "концептуально дані присутні у чанку але вони не відповідають однозначно на питання ціни оголошення"
+ }
+]

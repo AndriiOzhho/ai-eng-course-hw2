@@ -1,0 +1,60 @@
+{
+ "setup": {
+  "model": "anthropic/claude-haiku-5.5",
+  "temperature": null,
+  "reasoning": {
+   "enabled": false
+  },
+  "base_url": "https://openrouter.ai/api/v1",
+  "prompt_version": "v1",
+  "prompt_sha": "0beff0c7",
+  "retrieval": "hybrid+rerank",
+  "k": 5,
+  "context_budget_tokens": 2500,
+  "default_as_of": 1921,
+  "judge": {
+   "model": "openai/gpt-4o-mini",
+   "prompts": "judge-v2"
+  }
+ },
+ "cases": 23,
+ "repeat": 3,
+ "metrics": {
+  "pass": 0.7101449275362318,
+  "facts": 0.7666666666666666,
+  "cited": 0.7333333333333334,
+  "abstain": 1.0,
+  "false_abstain": 0.18333333333333335,
+  "context": 0.75,
+  "trapped": 0.0,
+  "unlabelled": 0.3608736942070276,
+  "judge": 0.6376811594202899,
+  "grounded": 0.8578431372549019,
+  "errors": 0.0
+ },
+ "rates": {
+  "t01": 1.0,
+  "t02": 0.0,
+  "t03": 1.0,
+  "t04": 0.0,
+  "t05": 1.0,
+  "t06": 0.0,
+  "t07": 0.3333333333333333,
+  "t08": 1.0,
+  "t09": 1.0,
+  "t10": 1.0,
+  "t11": 1.0,
+  "t12": 1.0,
+  "t13": 1.0,
+  "t14": 1.0,
+  "t15": 1.0,
+  "t16": 0.0,
+  "t17": 0.0,
+  "t18": 0.0,
+  "t19": 1.0,
+  "t20": 1.0,
+  "t21": 1.0,
+  "t22": 1.0,
+  "t23": 1.0
+ }
+}

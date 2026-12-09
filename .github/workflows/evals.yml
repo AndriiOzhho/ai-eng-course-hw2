@@ -1,0 +1,65 @@
+# Evals of the answers on every push and pull request that can change them (code, prompts, config, testset, chunks).
+# The job fails when a number of the run is worse than evals/baseline.json by more than the tolerance (src/evals.py: gate),
+# or when a case that passed in the baseline now (almost) never passes.
+#
+# Needs one secret: Settings -> Secrets and variables -> Actions -> New repository secret: OPENROUTER_API_KEY.
+# Cost of one run: about $0.05 (3 runs of 23 questions with claude-haiku-5.5, the judge gpt-4o-mini on every answer).
+name: evals
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "src/**"
+      - "prompts/**"
+      - "evals/**"
+      - "data/chunks.jsonl"
+      - "config.toml"
+      - "main.py"
+      - "requirements.txt"
+      - ".github/workflows/evals.yml"
+  pull_request:
+    paths:
+      - "src/**"
+      - "prompts/**"
+      - "evals/**"
+      - "data/chunks.jsonl"
+      - "config.toml"
+      - "main.py"
+      - "requirements.txt"
+      - ".github/workflows/evals.yml"
+  workflow_dispatch:
+
+concurrency:
+  group: evals-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  evals:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      # the two models of the search (about 200 MB) are downloaded once and kept between runs
+      - uses: actions/cache@v4
+        with:
+          path: .models
+          key: models-bge-small-en-v1.5-ms-marco-minilm-l6
+      - name: Check the testset (no key, no cost)
+        run: python main.py eval --lint
+      - name: Evals, the judge and the gate
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: python main.py eval --repeat 3 --judge --gate
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: eval-results
+          path: |
+            results/eval_report_*.md
+            results/eval_metrics_*.json
