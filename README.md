@@ -26,6 +26,8 @@ pip install -r requirements.txt
 copy .env.example .env          # відкрийте .env і впишіть ключ OpenRouter (OPENROUTER_API_KEY)
 ```
 
+На Linux і macOS: `source .venv/bin/activate` замість `Activate.ps1` і `cp .env.example .env` замість `copy`.
+
 Більше нічого встановлювати не треба: усі залежності, зокрема `truststore` (на комп'ютерах, де сховище сертифікатів
 Python відхиляє Hugging Face, код використовує системне сховище), є в `requirements.txt`, а моделі пошуку
 завантажуються самі при першому запуску.
@@ -39,8 +41,8 @@ Python відхиляє Hugging Face, код використовує систе
 python main.py ask "Was it legal to have more than one wife in Britain in 1920?"
 ```
 
-Перший запуск завантажує дві локальні моделі пошуку (≈ 65 МБ і ≈ 90 МБ) у `.models/` і будує індекс (хвилина-дві,
-embeddings кешуються в `output/embeddings_cache.npz`); далі відповідь приходить за кілька секунд.
+Перший запуск завантажує дві локальні моделі пошуку (≈ 65 МБ і ≈ 90 МБ) у `.models/` і будує індекс (на чистому комп'ютері
+≈ 3–4 хвилини; embeddings кешуються в `output/embeddings_cache.npz`); далі відповідь приходить за кілька секунд.
 
 **Ключ.** Потрібен лише для відповідей і для судді-моделі; пошук (`search`), `ingest`, `eval-retrieval` і
 `eval --lint` працюють без нього. Файл `.env` у `.gitignore`, у репозиторій потрапляє лише `.env.example`.
@@ -66,7 +68,7 @@ python main.py ingest
 
 Вона читає `data/raw/` і перезаписує `data/chunks.jsonl`, `data/chunks_fixed.jsonl`, `data/documents.csv`,
 `data/ingest_report.md`. Ключ API на цьому кроці не потрібен. Прогін **відтворюваний**: повторний запуск дає
-побайтово ті самі файли. Версія набору даних (хеш хешів чанків) і версія конвеєра (`hw2-ingest-v7`) записані в
+ті самі чанки й ту саму версію набору даних. Версія набору даних (хеш хешів чанків) і версія конвеєра (`hw2-ingest-v7`) записані в
 звіті й у кожному чанку (`pipeline_version`); версію конвеєра піднімають вручну, коли змінюються правила
 витягування або нарізки.
 
